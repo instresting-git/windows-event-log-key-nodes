@@ -2,6 +2,8 @@
 
 對應 Medium 文章 **《Windows Event Log 的關鍵節點在哪裡？──從 278 份攻擊樣本反推可操作的偵測節點》** 的獨立程式碼與重現用資料。
 
+**語言：** 繁體中文（本頁） · [English](README_EN.md)
+
 > 授權：[MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權）。全文見 [`LICENSE`](LICENSE)。
 
 - 中文文章：[`medium/01_windows_event_log_key_nodes.md`](medium/01_windows_event_log_key_nodes.md)
