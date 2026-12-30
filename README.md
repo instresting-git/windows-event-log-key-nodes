@@ -2,6 +2,8 @@
 
 對應 Medium 文章 **《Windows Event Log 的關鍵節點在哪裡？──從 278 份攻擊樣本反推可操作的偵測節點》** 的獨立程式碼與重現用資料。
 
+> 授權：[MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權）。全文見 [`LICENSE`](LICENSE)。
+
 - 中文文章：[`medium/01_windows_event_log_key_nodes.md`](medium/01_windows_event_log_key_nodes.md)
 - English article: [`medium/01_windows_event_log_key_nodes_en.md`](medium/01_windows_event_log_key_nodes_en.md)
 - 文章圖 1：[`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
@@ -140,4 +142,4 @@ python3 scripts/verify_xpath_hits.py         # 需要 lxml + parsed/ + notes/
 - 278 檔均成功解碼；圖 1 與文章的數字都是這個 pinned 語料的描述統計，**不是**企業環境的事件量基準或誤報率。
 - 文章原始研究亦包含手寫的事件節點筆記與 XPath 抽驗；此 repo 只帶再現所需的程式與小型輸入資料，完整長篇報告不是此文章 repo 的必要輸出。
 - `analysis/notes/` 是封存的原始研究筆記，可能保留研究過程中未採用的初步讀值；對外文章主張以已修正的中／英文文章與 `scripts/validate_article_claims.py` 的 34 項檢查為準。
-- 本 repo 自製程式碼與文章以 MIT 授權（見 `LICENSE`）；上游語料為其作者以 GPLv3 釋出，使用時請遵循上游授權。
+- 本 repo 自製程式碼與文章以 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) 授權（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權；`LICENSE` 全文為未修改的 MITNC-1.1 條款，僅依官方指示替換著作權人以標示本 repo）。上游 `sbousseaden/evtx-attack-samples` 語料為其作者以 GPLv3 釋出、不包含在本 repo，使用時請遵循上游授權。
