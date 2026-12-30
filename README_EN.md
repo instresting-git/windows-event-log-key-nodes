@@ -6,13 +6,11 @@ Standalone code and reproducibility data for the Medium article **“Where Are t
 
 > License: [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) (SPDX: `LicenseRef-MITNC-1.1`; source-available, not an OSI-approved open-source license). See [`LICENSE`](LICENSE) for the full text.
 
-- Traditional Chinese article: [`medium/01_windows_event_log_key_nodes.md`](medium/01_windows_event_log_key_nodes.md)
-- English article: [`medium/01_windows_event_log_key_nodes_en.md`](medium/01_windows_event_log_key_nodes_en.md)
 - Article Figure 1: [`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
 - §4.1 High-Value Node Quick Reference image (English): [`medium/assets/fig_quick_reference_en.png`](medium/assets/fig_quick_reference_en.png)
 - §4.1 High-Value Node Quick Reference image (Traditional Chinese): [`medium/assets/fig_quick_reference_zh.png`](medium/assets/fig_quick_reference_zh.png)
 
-This repository contains only **the code, aggregate statistics, and articles written by the author**. The upstream [`sbousseaden/evtx-attack-samples`](https://github.com/sbousseaden/evtx-attack-samples) corpus (278 `.evtx` files, GPLv3) is **not redistributed here**; `scripts/fetch_corpus.sh` fetches the pinned commit into the git-ignored `repo/` directory when needed.
+This repository contains only **the code, aggregate statistics, figures, and reproducibility documentation written by the author**; the Medium article itself is not included. The upstream [`sbousseaden/evtx-attack-samples`](https://github.com/sbousseaden/evtx-attack-samples) corpus (278 `.evtx` files, GPLv3) is **not redistributed here**; `scripts/fetch_corpus.sh` fetches the pinned commit into the git-ignored `repo/` directory when needed.
 
 ## Data Flow
 
@@ -50,8 +48,6 @@ Core numbers from the article (all reproducible from the flow above):
 
 | Path | Purpose |
 |---|---|
-| `medium/01_windows_event_log_key_nodes.md` | Traditional Chinese article (matches the Medium version) |
-| `medium/01_windows_event_log_key_nodes_en.md` | English article |
 | `medium/assets/fig1_named_channel_volume.png` | Article Figure 1 (1440×880) |
 | `medium/assets/fig_quick_reference_en.png` | §4.1 High-Value Node Quick Reference (English, 1800×2223; rendered from table data) |
 | `medium/assets/fig_quick_reference_zh.png` | §4.1 High-Value Node Quick Reference (Traditional Chinese, 1800×2043; rendered from table data) |
@@ -143,5 +139,5 @@ Both language versions of Article 1 were re-checked against all 278 files and 37
 - `all_files` in `analysis/channel_eid_stats.json` comes from every file actually scanned; the distinct-file count for a channel is the union of `all_files`, not the sum of each EventID's `files` count.
 - All 278 files decoded successfully; Figure 1 and the article numbers are descriptive statistics of this pinned corpus, **not** a baseline for event volume or false-positive rates in enterprise environments.
 - The original research also included handwritten event-node notes and XPath spot checks; this repo carries only the code and small input data needed to reproduce the article, not the full long-form report.
-- `analysis/notes/` contains archived raw research notes and may retain preliminary values that were not adopted; public article claims are governed by the corrected Chinese/English articles and the 34 checks in `scripts/validate_article_claims.py`.
-- The code and articles authored in this repo are licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) (SPDX: `LicenseRef-MITNC-1.1`; source-available, not an OSI-approved open-source license; `LICENSE` is the unmodified MITNC-1.1 text except for the copyright holder line, replaced per the official instructions to identify this repo). The upstream `sbousseaden/evtx-attack-samples` corpus is released by its authors under GPLv3, is not included in this repo, and remains subject to its own license.
+- `analysis/notes/` contains archived raw research notes and may retain preliminary values that were not adopted; public article claims are governed by the Chinese/English articles published on Medium and the 34 checks in `scripts/validate_article_claims.py`.
+- The code, figures, and documentation authored in this repo are licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) (SPDX: `LicenseRef-MITNC-1.1`; source-available, not an OSI-approved open-source license; `LICENSE` is the unmodified MITNC-1.1 text except for the copyright holder line, replaced per the official instructions to identify this repo). The upstream `sbousseaden/evtx-attack-samples` corpus is released by its authors under GPLv3, is not included in this repo, and remains subject to its own license.

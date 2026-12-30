@@ -6,13 +6,11 @@
 
 > 授權：[MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權）。全文見 [`LICENSE`](LICENSE)。
 
-- 中文文章：[`medium/01_windows_event_log_key_nodes.md`](medium/01_windows_event_log_key_nodes.md)
-- English article: [`medium/01_windows_event_log_key_nodes_en.md`](medium/01_windows_event_log_key_nodes_en.md)
 - 文章圖 1：[`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
 - §4.1 高價值節點速查表圖（English）：[`medium/assets/fig_quick_reference_en.png`](medium/assets/fig_quick_reference_en.png)
 - §4.1 高價值節點速查表圖（繁體中文）：[`medium/assets/fig_quick_reference_zh.png`](medium/assets/fig_quick_reference_zh.png)
 
-本 repo 只包含**自行撰寫的程式碼、彙整統計與文章**。上游 `sbousseaden/evtx-attack-samples` 語料（278 份 `.evtx`，GPLv3）**不隨 repo 散布**；`scripts/fetch_corpus.sh` 會在需要時把固定 commit 抓進已忽略的 `repo/`。
+本 repo 只包含**自行撰寫的程式碼、彙整統計、圖表與重現文件**；Medium 文章原文不隨 repo 散布。上游 `sbousseaden/evtx-attack-samples` 語料（278 份 `.evtx`，GPLv3）**不隨 repo 散布**；`scripts/fetch_corpus.sh` 會在需要時把固定 commit 抓進已忽略的 `repo/`。
 
 ## 這個 repo 的資料流
 
@@ -50,8 +48,6 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 
 | 路徑 | 用途 |
 |---|---|
-| `medium/01_windows_event_log_key_nodes.md` | 中文文章原文（與 Medium 版一致） |
-| `medium/01_windows_event_log_key_nodes_en.md` | 英文對照版 |
 | `medium/assets/fig1_named_channel_volume.png` | 文章圖 1（1440×880） |
 | `medium/assets/fig_quick_reference_en.png` | §4.1 高價值節點速查表（English，1800×2223；由表格資料渲染） |
 | `medium/assets/fig_quick_reference_zh.png` | §4.1 高價值節點速查表（繁體中文，1800×2043；由表格資料渲染） |
@@ -142,6 +138,6 @@ python3 scripts/verify_xpath_hits.py         # 需要 lxml + parsed/ + notes/
 - `evtx_dump` 使用 `-o jsonl --separate-json-attributes`，保留 `System.Provider_attributes.Name/Guid`、`EventData`/`UserData` 等屬性；`channel_eid_stats.json` 的 raw ETW 節點統一命名為 `ETW-RAW (System.Channel missing)`。
 - `analysis/channel_eid_stats.json` 的 `all_files` 來自實際掃到的每個檔案；同一 channel 的獨立檔案數是 `all_files` 的聯集，不是把各 EventID 的 `files` 數字相加。
 - 278 檔均成功解碼；圖 1 與文章的數字都是這個 pinned 語料的描述統計，**不是**企業環境的事件量基準或誤報率。
-- 文章原始研究亦包含手寫的事件節點筆記與 XPath 抽驗；此 repo 只帶再現所需的程式與小型輸入資料，完整長篇報告不是此文章 repo 的必要輸出。
-- `analysis/notes/` 是封存的原始研究筆記，可能保留研究過程中未採用的初步讀值；對外文章主張以已修正的中／英文文章與 `scripts/validate_article_claims.py` 的 34 項檢查為準。
-- 本 repo 自製程式碼與文章以 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) 授權（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權；`LICENSE` 全文為未修改的 MITNC-1.1 條款，僅依官方指示替換著作權人以標示本 repo）。上游 `sbousseaden/evtx-attack-samples` 語料為其作者以 GPLv3 釋出、不包含在本 repo，使用時請遵循上游授權。
+- 文章原始研究亦包含手寫的事件節點筆記與 XPath 抽驗；此 repo 只帶再現所需的程式與小型輸入資料，完整長篇報告不是此程式碼 repo 的必要輸出。
+- `analysis/notes/` 是封存的原始研究筆記，可能保留研究過程中未採用的初步讀值；對外文章主張以 Medium 上的中／英文文章與 `scripts/validate_article_claims.py` 的 34 項檢查為準。
+- 本 repo 自製程式碼、圖表與文件以 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) 授權（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權；`LICENSE` 全文為未修改的 MITNC-1.1 條款，僅依官方指示替換著作權人以標示本 repo）。上游 `sbousseaden/evtx-attack-samples` 語料為其作者以 GPLv3 釋出、不包含在本 repo，使用時請遵循上游授權。
