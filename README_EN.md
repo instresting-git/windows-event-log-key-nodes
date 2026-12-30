@@ -2,6 +2,8 @@
 
 Standalone code and reproducibility data for the Medium article **“Where Are the Critical Nodes in Windows Event Logs? Reverse-Engineering Actionable Detection Nodes from 278 Attack Samples”**.
 
+![Article 1 preview: Windows Event Log Key Nodes](medium/assets/preview.png)
+
 **Languages:** English (this page) · [Traditional Chinese](README.md)
 
 > License: [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) (SPDX: `LicenseRef-MITNC-1.1`; source-available, not an OSI-approved open-source license). See [`LICENSE`](LICENSE) for the full text.
@@ -9,6 +11,7 @@ Standalone code and reproducibility data for the Medium article **“Where Are t
 - Article Figure 1: [`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
 - §4.1 High-Value Node Quick Reference image (English): [`medium/assets/fig_quick_reference_en.png`](medium/assets/fig_quick_reference_en.png)
 - §4.1 High-Value Node Quick Reference image (Traditional Chinese): [`medium/assets/fig_quick_reference_zh.png`](medium/assets/fig_quick_reference_zh.png)
+- Repository preview image: [`medium/assets/preview.png`](medium/assets/preview.png)
 
 This repository contains only **the code, aggregate statistics, figures, and reproducibility documentation written by the author**; the Medium article itself is not included. The upstream [`sbousseaden/evtx-attack-samples`](https://github.com/sbousseaden/evtx-attack-samples) corpus (278 `.evtx` files, GPLv3) is **not redistributed here**; `scripts/fetch_corpus.sh` fetches the pinned commit into the git-ignored `repo/` directory when needed.
 
@@ -48,6 +51,7 @@ Core numbers from the article (all reproducible from the flow above):
 
 | Path | Purpose |
 |---|---|
+| `medium/assets/preview.png` | Repository / social preview cover (1200×630, English in-image text) |
 | `medium/assets/fig1_named_channel_volume.png` | Article Figure 1 (1440×880) |
 | `medium/assets/fig_quick_reference_en.png` | §4.1 High-Value Node Quick Reference (English, 1800×2223; rendered from table data) |
 | `medium/assets/fig_quick_reference_zh.png` | §4.1 High-Value Node Quick Reference (Traditional Chinese, 1800×2043; rendered from table data) |
@@ -55,6 +59,7 @@ Core numbers from the article (all reproducible from the flow above):
 | `scripts/dump_all.py` | Decode all EVTX files in parallel with `evtx_dump`, producing `parsed/manifest.json` and JSONL |
 | `scripts/analyze_parsed.py` | Rebuild aggregate statistics `analysis/channel_eid_stats.json` and `analysis/article1_metrics.json` from `parsed/` |
 | `scripts/make_fig1.py` | Re-render Article Figure 1 from the aggregate statistics (Pillow) |
+| `scripts/make_preview.py` | Re-render the repository preview cover from `analysis/article1_metrics.json` (Pillow) |
 | `scripts/make_quick_reference_figure.py` | Render the English and Traditional Chinese §4.1 quick-reference images from `analysis/quick_reference_table.json` (HTML/CSS + headless Chrome) |
 | `scripts/validate_article_claims.py` | Re-verify Article 1's factual claims (BITS fields, 1102, WMI, PsExec, 7036, time range, etc.; standard library only) |
 | `scripts/build_master_dictionary.py` | Deep-dive report helper: build a cross-file Provider/EventID/field dictionary |
@@ -99,6 +104,10 @@ python3 scripts/make_quick_reference_figure.py
 python3 scripts/validate_article_claims.py --parsed parsed \
   --out analysis/article1_claim_checks.json
 # Expected output: 34/34 checks passed
+
+# 7) Optional: re-render the repository preview cover (Pillow)
+python3 scripts/make_preview.py
+# Produces medium/assets/preview.png (1200×630)
 ```
 
 If you already have a cleanly parsed `parsed/` directory (`manifest.json` + `000.jsonl`…), you can skip steps 2–3; both `scripts/analyze_parsed.py --parsed /path/to/parsed` and `scripts/dump_all.py --repo ... --out ...` accept custom paths.

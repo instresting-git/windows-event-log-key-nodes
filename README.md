@@ -2,6 +2,8 @@
 
 對應 Medium 文章 **《Windows Event Log 的關鍵節點在哪裡？──從 278 份攻擊樣本反推可操作的偵測節點》** 的獨立程式碼與重現用資料。
 
+![文章一預覽封面：Windows Event Log Key Nodes](medium/assets/preview.png)
+
 **語言：** 繁體中文（本頁） · [English](README_EN.md)
 
 > 授權：[MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)（SPDX：`LicenseRef-MITNC-1.1`；source-available，非 OSI 開源授權）。全文見 [`LICENSE`](LICENSE)。
@@ -9,6 +11,7 @@
 - 文章圖 1：[`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
 - §4.1 高價值節點速查表圖（English）：[`medium/assets/fig_quick_reference_en.png`](medium/assets/fig_quick_reference_en.png)
 - §4.1 高價值節點速查表圖（繁體中文）：[`medium/assets/fig_quick_reference_zh.png`](medium/assets/fig_quick_reference_zh.png)
+- Repo 預覽封面：[`medium/assets/preview.png`](medium/assets/preview.png)
 
 本 repo 只包含**自行撰寫的程式碼、彙整統計、圖表與重現文件**；Medium 文章原文不隨 repo 散布。上游 `sbousseaden/evtx-attack-samples` 語料（278 份 `.evtx`，GPLv3）**不隨 repo 散布**；`scripts/fetch_corpus.sh` 會在需要時把固定 commit 抓進已忽略的 `repo/`。
 
@@ -48,6 +51,7 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 
 | 路徑 | 用途 |
 |---|---|
+| `medium/assets/preview.png` | Repo／社群預覽封面（1200×630，圖內英文） |
 | `medium/assets/fig1_named_channel_volume.png` | 文章圖 1（1440×880） |
 | `medium/assets/fig_quick_reference_en.png` | §4.1 高價值節點速查表（English，1800×2223；由表格資料渲染） |
 | `medium/assets/fig_quick_reference_zh.png` | §4.1 高價值節點速查表（繁體中文，1800×2043；由表格資料渲染） |
@@ -55,6 +59,7 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 | `scripts/dump_all.py` | 平行呼叫 `evtx_dump` 解碼所有 EVTX，產生 `parsed/manifest.json` 與 JSONL |
 | `scripts/analyze_parsed.py` | 從 `parsed/` 重建聚合統計 `analysis/channel_eid_stats.json`、`analysis/article1_metrics.json` |
 | `scripts/make_fig1.py` | 由聚合統計重畫文章圖 1（Pillow） |
+| `scripts/make_preview.py` | 由 `analysis/article1_metrics.json` 重畫 repo 預覽封面（Pillow） |
 | `scripts/make_quick_reference_figure.py` | 由 `analysis/quick_reference_table.json` 重畫中英文 §4.1 速查表圖片（HTML/CSS + headless Chrome） |
 | `scripts/validate_article_claims.py` | 逐項重驗文章一的事實宣稱（BITS 欄位、1102、WMI、PsExec、7036、時間範圍等；純標準庫） |
 | `scripts/build_master_dictionary.py` | 深入報告用：建立跨檔 Provider/EventID/欄位字典 |
@@ -99,6 +104,10 @@ python3 scripts/make_quick_reference_figure.py
 python3 scripts/validate_article_claims.py --parsed parsed \
   --out analysis/article1_claim_checks.json
 # 預期輸出：34/34 checks passed
+
+# 7) 可選：重畫 repo 預覽封面圖（Pillow）
+python3 scripts/make_preview.py
+# 會產生 medium/assets/preview.png（1200×630）
 ```
 
 若你手上已經有乾淨解析好的 `parsed/`（`manifest.json` + `000.jsonl`…），可以跳過 2–3 步；`scripts/analyze_parsed.py --parsed /path/to/parsed` 與 `scripts/dump_all.py --repo ... --out ...` 都支援自訂路徑。
