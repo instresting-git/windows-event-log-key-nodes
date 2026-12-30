@@ -175,23 +175,9 @@
 
 ### 4.1 高價值節點速查（依實測結果整理）
 
-| 節點 | 關鍵欄位／實測值 | 偵測用途與備註 |
-|---|---|---|
-| Sysmon 1 | `Image`、`CommandLine`、`ParentImage`、`User`、`Hashes` | 行程血緣與命令列；勿依賴 `RuleName` |
-| Sysmon 10 | `TargetImage='…\lsass.exe'`、`GrantedAccess`、`SourceImage`、`CallTrace` | LSASS 存取；用位元遮罩，不要只比 `0x1fffff` |
-| Sysmon 12／13 | `EventType`、`TargetObject`（Run／IFEO `Debugger`／Winlogon `Shell`／AppInit／LSA／SSP）、`Details` | 登錄檔持久化；`DeleteValue` 無 `Details`，預設值帶 `\(Default)` |
-| Security 4688 | `NewProcessName`、`ParentProcessName` | 本語料 `CommandLine` 全空；需與 Sysmon 1 互補 |
-| Security 4662 | `ObjectServer='DS'`、`AccessMask='0x100'`、`Properties` 內 DCSync GUID | DCSync；需 SACL，排除 `$` 結尾電腦帳戶 |
-| Security 4698／4702 | `TaskName`（如 `\CYAlyNSS`）、`TaskContent` | 排程工作持久化；需 SACL「其他物件存取」 |
-| Security 5140／5145 | `ShareName='\\*\ADMIN$'`、`ShareLocalPath='\??\C:\Windows'`、`RelativeTargetName`、`SubjectUserName`、`IpAddress` | 橫向檔案存取；5145 本集 958 筆，需多欄關聯與基線 |
-| Security 1102／System 104 | `UserData/*/SubjectUserName`、`SubjectDomainName`、`SubjectUserSid`、`SubjectLogonId`（本集） | 反鑑識清日誌；但本語料 24 筆 1102 全在檔首，是採集邊界 |
-| System 7045 | `ServiceName`、`ImagePath`、`ServiceType`、`StartType`、`AccountName` | 服務安裝；與 7036 及 Sysmon 1／13 關聯 |
-| System 7036 | `param1`、`param2`、`Binary` 尾碼 `/4` running、`/1` stopped | 服務狀態；`wisvc` 曾以 `/1` 造成誤讀 |
-| PowerShell 4104 | `ScriptBlockText`、`ScriptBlockId`、`MessageNumber`、`MessageTotal`、`Path` | 完整腳本內容；經典 800 沒有腳本本文 |
-| BITS 59／60／61 | `transferId`、`ActivityID`；59／60 的 `url`／`name`；3／4 無 `url`；61 無 `NotifyCmdLine` | 一般下載來源看 59／60；`persist_bitsadmin` 的 59／60 `url` 指向本地 `cmd.exe`（notify 目標），命令列看 Sysmon 1 |
-| MSSQL 15457／18456 | 無名 `Data[1]`／`Data[2]`／`Data[3]`；18456 `Level=0`、`Qualifiers=49152` | `xp_cmdshell` 設定變更、登入失敗；不可用 `Data[@Name]` 或 `Level=4` 硬過濾 |
-| RDP 1149＋RdpCoreTS＋4624 | 1149 `Param1`（帳號）／`Param2`（工作站）／`Param3`（IP）；4624 `LogonType=10` | 網路認證≠互動登入，需合併看 |
-| ETW-RPC EID 5／6 | `InterfaceUuid`、`ProcNum`、`Endpoint`、`Protocol`、`NetworkAddress` | PetitPotam：EFSR `ProcNum=0`；ZeroLogon：MS-NRPC `ProcNum=4/15/30` |
+![高價值節點速查：依 278 個 EVTX 檔、37,364 筆事件實測整理的 15 類節點、關鍵欄位與偵測備註](assets/fig_quick_reference_zh.png)
+
+*高價值節點速查表（繁體中文）；欄位名稱與實測值均保留本語料庫 278 個 EVTX 檔、37,364 筆事件的觀察結果。*
 
 ### 4.2 XPath 起點
 

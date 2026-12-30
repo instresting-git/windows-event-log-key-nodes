@@ -1,0 +1,176 @@
+{
+  "en": {
+    "title": "High-Value Node Quick Reference",
+    "kicker": "ARTICLE 1 · SECTION 4.1",
+    "subtitle": "Compiled from observed data across 278 EVTX files and 37,364 events",
+    "headers": [
+      "Node",
+      "Key fields / observed values",
+      "Detection use and notes"
+    ],
+    "rows": [
+      {
+        "node": "Sysmon 1",
+        "fields": "`Image`, `CommandLine`, `ParentImage`, `User`, `Hashes`",
+        "notes": "Process lineage and command line; do not rely on `RuleName`"
+      },
+      {
+        "node": "Sysmon 10",
+        "fields": "`TargetImage='…\\lsass.exe'`, `GrantedAccess`, `SourceImage`, `CallTrace`",
+        "notes": "LSASS access; use a bitmask, not only `0x1fffff`"
+      },
+      {
+        "node": "Sysmon 12/13",
+        "fields": "`EventType`, `TargetObject` (Run / IFEO `Debugger` / Winlogon `Shell` / AppInit / LSA / SSP), `Details`",
+        "notes": "Registry persistence; `DeleteValue` has no `Details`; default values end with `\\(Default)`"
+      },
+      {
+        "node": "Security 4688",
+        "fields": "`NewProcessName`, `ParentProcessName`",
+        "notes": "`CommandLine` is empty throughout this corpus; complement with Sysmon 1"
+      },
+      {
+        "node": "Security 4662",
+        "fields": "`ObjectServer='DS'`, `AccessMask='0x100'`, DCSync GUIDs in `Properties`",
+        "notes": "DCSync; requires SACL; exclude computer accounts ending in `$`"
+      },
+      {
+        "node": "Security 4698/4702",
+        "fields": "`TaskName` (such as `\\CYAlyNSS`), `TaskContent`",
+        "notes": "Scheduled-task persistence; requires the “Other Object Access” SACL"
+      },
+      {
+        "node": "Security 5140/5145",
+        "fields": "`ShareName='\\\\*\\ADMIN$'`, `ShareLocalPath='\\??\\C:\\Windows'`, `RelativeTargetName`, `SubjectUserName`, `IpAddress`",
+        "notes": "Lateral file access; 5145 has 958 records in this corpus and needs multi-field correlation and baselines"
+      },
+      {
+        "node": "Security 1102/System 104",
+        "fields": "`UserData/*/SubjectUserName`, `SubjectDomainName`, `SubjectUserSid`, `SubjectLogonId` (in this corpus)",
+        "notes": "Anti-forensic log clearing; however, all 24 1102 records here are at file start and represent a collection boundary"
+      },
+      {
+        "node": "System 7045",
+        "fields": "`ServiceName`, `ImagePath`, `ServiceType`, `StartType`, `AccountName`",
+        "notes": "Service installation; correlate with 7036 and Sysmon 1/13"
+      },
+      {
+        "node": "System 7036",
+        "fields": "`param1`, `param2`, `Binary` suffix `/4` running, `/1` stopped",
+        "notes": "Service state; `wisvc` with `/1` has caused misreads"
+      },
+      {
+        "node": "PowerShell 4104",
+        "fields": "`ScriptBlockText`, `ScriptBlockId`, `MessageNumber`, `MessageTotal`, `Path`",
+        "notes": "Full script content; classic 800 has no script body"
+      },
+      {
+        "node": "BITS 59/60/61",
+        "fields": "`transferId`, `ActivityID`; `url`/`name` on 59/60; 3/4 have no `url`; 61 has no `NotifyCmdLine`",
+        "notes": "For ordinary downloads inspect 59/60; in `persist_bitsadmin`, 59/60 `url` points to local `cmd.exe` (the notify target), and the command line is in Sysmon 1"
+      },
+      {
+        "node": "MSSQL 15457/18456",
+        "fields": "Unnamed `Data[1]`/`Data[2]`/`Data[3]`; 18456 `Level=0`, `Qualifiers=49152`",
+        "notes": "`xp_cmdshell` configuration change, logon failure; cannot hard-filter with `Data[@Name]` or `Level=4`"
+      },
+      {
+        "node": "RDP 1149 + RdpCoreTS + 4624",
+        "fields": "1149 `Param1` (account) / `Param2` (workstation) / `Param3` (IP); 4624 `LogonType=10`",
+        "notes": "Network authentication ≠ interactive logon; inspect together"
+      },
+      {
+        "node": "ETW-RPC EID 5/6",
+        "fields": "`InterfaceUuid`, `ProcNum`, `Endpoint`, `Protocol`, `NetworkAddress`",
+        "notes": "PetitPotam: EFSR `ProcNum=0`; ZeroLogon: MS-NRPC `ProcNum=4/15/30`"
+      }
+    ]
+  },
+  "zh": {
+    "title": "高價值節點速查",
+    "kicker": "文章一 · 第 4.1 節",
+    "subtitle": "依 278 個 EVTX 檔、37,364 筆事件實測整理",
+    "headers": [
+      "節點",
+      "關鍵欄位／實測值",
+      "偵測用途與備註"
+    ],
+    "rows": [
+      {
+        "node": "Sysmon 1",
+        "fields": "`Image`、`CommandLine`、`ParentImage`、`User`、`Hashes`",
+        "notes": "行程血緣與命令列；勿依賴 `RuleName`"
+      },
+      {
+        "node": "Sysmon 10",
+        "fields": "`TargetImage='…\\lsass.exe'`、`GrantedAccess`、`SourceImage`、`CallTrace`",
+        "notes": "LSASS 存取；用位元遮罩，不要只比 `0x1fffff`"
+      },
+      {
+        "node": "Sysmon 12／13",
+        "fields": "`EventType`、`TargetObject`（Run／IFEO `Debugger`／Winlogon `Shell`／AppInit／LSA／SSP）、`Details`",
+        "notes": "登錄檔持久化；`DeleteValue` 無 `Details`，預設值帶 `\\(Default)`"
+      },
+      {
+        "node": "Security 4688",
+        "fields": "`NewProcessName`、`ParentProcessName`",
+        "notes": "本語料 `CommandLine` 全空；需與 Sysmon 1 互補"
+      },
+      {
+        "node": "Security 4662",
+        "fields": "`ObjectServer='DS'`、`AccessMask='0x100'`、`Properties` 內 DCSync GUID",
+        "notes": "DCSync；需 SACL，排除 `$` 結尾電腦帳戶"
+      },
+      {
+        "node": "Security 4698／4702",
+        "fields": "`TaskName`（如 `\\CYAlyNSS`）、`TaskContent`",
+        "notes": "排程工作持久化；需 SACL「其他物件存取」"
+      },
+      {
+        "node": "Security 5140／5145",
+        "fields": "`ShareName='\\\\*\\ADMIN$'`、`ShareLocalPath='\\??\\C:\\Windows'`、`RelativeTargetName`、`SubjectUserName`、`IpAddress`",
+        "notes": "橫向檔案存取；5145 本集 958 筆，需多欄關聯與基線"
+      },
+      {
+        "node": "Security 1102／System 104",
+        "fields": "`UserData/*/SubjectUserName`、`SubjectDomainName`、`SubjectUserSid`、`SubjectLogonId`（本集）",
+        "notes": "反鑑識清日誌；但本語料 24 筆 1102 全在檔首，是採集邊界"
+      },
+      {
+        "node": "System 7045",
+        "fields": "`ServiceName`、`ImagePath`、`ServiceType`、`StartType`、`AccountName`",
+        "notes": "服務安裝；與 7036 及 Sysmon 1／13 關聯"
+      },
+      {
+        "node": "System 7036",
+        "fields": "`param1`、`param2`、`Binary` 尾碼 `/4` running、`/1` stopped",
+        "notes": "服務狀態；`wisvc` 曾以 `/1` 造成誤讀"
+      },
+      {
+        "node": "PowerShell 4104",
+        "fields": "`ScriptBlockText`、`ScriptBlockId`、`MessageNumber`、`MessageTotal`、`Path`",
+        "notes": "完整腳本內容；經典 800 沒有腳本本文"
+      },
+      {
+        "node": "BITS 59／60／61",
+        "fields": "`transferId`、`ActivityID`；59／60 的 `url`／`name`；3／4 無 `url`；61 無 `NotifyCmdLine`",
+        "notes": "一般下載來源看 59／60；`persist_bitsadmin` 的 59／60 `url` 指向本地 `cmd.exe`（notify 目標），命令列看 Sysmon 1"
+      },
+      {
+        "node": "MSSQL 15457／18456",
+        "fields": "無名 `Data[1]`／`Data[2]`／`Data[3]`；18456 `Level=0`、`Qualifiers=49152`",
+        "notes": "`xp_cmdshell` 設定變更、登入失敗；不可用 `Data[@Name]` 或 `Level=4` 硬過濾"
+      },
+      {
+        "node": "RDP 1149＋RdpCoreTS＋4624",
+        "fields": "1149 `Param1`（帳號）／`Param2`（工作站）／`Param3`（IP）；4624 `LogonType=10`",
+        "notes": "網路認證≠互動登入，需合併看"
+      },
+      {
+        "node": "ETW-RPC EID 5／6",
+        "fields": "`InterfaceUuid`、`ProcNum`、`Endpoint`、`Protocol`、`NetworkAddress`",
+        "notes": "PetitPotam：EFSR `ProcNum=0`；ZeroLogon：MS-NRPC `ProcNum=4/15/30`"
+      }
+    ]
+  }
+}

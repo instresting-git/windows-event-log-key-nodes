@@ -5,6 +5,8 @@
 - 中文文章：[`medium/01_windows_event_log_key_nodes.md`](medium/01_windows_event_log_key_nodes.md)
 - English article: [`medium/01_windows_event_log_key_nodes_en.md`](medium/01_windows_event_log_key_nodes_en.md)
 - 文章圖 1：[`medium/assets/fig1_named_channel_volume.png`](medium/assets/fig1_named_channel_volume.png)
+- §4.1 高價值節點速查表圖（English）：[`medium/assets/fig_quick_reference_en.png`](medium/assets/fig_quick_reference_en.png)
+- §4.1 高價值節點速查表圖（繁體中文）：[`medium/assets/fig_quick_reference_zh.png`](medium/assets/fig_quick_reference_zh.png)
 
 本 repo 只包含**自行撰寫的程式碼、彙整統計與文章**。上游 `sbousseaden/evtx-attack-samples` 語料（278 份 `.evtx`，GPLv3）**不隨 repo 散布**；`scripts/fetch_corpus.sh` 會在需要時把固定 commit 抓進已忽略的 `repo/`。
 
@@ -47,10 +49,13 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 | `medium/01_windows_event_log_key_nodes.md` | 中文文章原文（與 Medium 版一致） |
 | `medium/01_windows_event_log_key_nodes_en.md` | 英文對照版 |
 | `medium/assets/fig1_named_channel_volume.png` | 文章圖 1（1440×880） |
+| `medium/assets/fig_quick_reference_en.png` | §4.1 高價值節點速查表（English，1800×2223；由表格資料渲染） |
+| `medium/assets/fig_quick_reference_zh.png` | §4.1 高價值節點速查表（繁體中文，1800×2043；由表格資料渲染） |
 | `scripts/fetch_corpus.sh` | 抓取上游語料並切到 pinned commit `4ceed2f4706daf601c212a8f91c113dd85349a2c` |
 | `scripts/dump_all.py` | 平行呼叫 `evtx_dump` 解碼所有 EVTX，產生 `parsed/manifest.json` 與 JSONL |
 | `scripts/analyze_parsed.py` | 從 `parsed/` 重建聚合統計 `analysis/channel_eid_stats.json`、`analysis/article1_metrics.json` |
 | `scripts/make_fig1.py` | 由聚合統計重畫文章圖 1（Pillow） |
+| `scripts/make_quick_reference_figure.py` | 由 `analysis/quick_reference_table.json` 重畫中英文 §4.1 速查表圖片（HTML/CSS + headless Chrome） |
 | `scripts/validate_article_claims.py` | 逐項重驗文章一的事實宣稱（BITS 欄位、1102、WMI、PsExec、7036、時間範圍等；純標準庫） |
 | `scripts/build_master_dictionary.py` | 深入報告用：建立跨檔 Provider/EventID/欄位字典 |
 | `scripts/build_auto_cards.py` | 深入報告用：產生每檔自動節點卡 |
@@ -60,12 +65,13 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 | `scripts/verify_xpath_hits.py` | 深入報告用：用 `lxml` 實跑 XPath 命中數（需 `lxml`） |
 | `analysis/channel_eid_stats.json` | 已提交的聚合統計（150 rows，來自 `parsed/`，不含原始事件） |
 | `analysis/article1_metrics.json` | 已提交的文章指標摘要（圖表與表格引用值） |
+| `analysis/quick_reference_table.json` | 中英文 §4.1 速查表內容（15 類節點的節點名、關鍵欄位、偵測備註） |
 | `analysis/article1_claim_checks.json` | 文章一宣稱驗證報告（34 項 checks，全部 PASS） |
 | `analysis/eid_lookup_index.json`、`analysis/1102_positions.json`、`analysis/notes/` | XPath/1102 深入驗證所需的小型研究輸入資料 |
 
 ## 重現方式
 
-需求：Python 3.10+、`git`、可用的 Rust [`evtx`](https://github.com/omerbenamram/evtx) 命令列工具 `evtx_dump`（放在 `PATH`，或用 `--evtx-dump /path/to/evtx_dump` 指定）。核心腳本無第三方 Python 套件；畫圖需要 Pillow，深入 XPath 驗證需要 lxml。
+需求：Python 3.10+、`git`、可用的 Rust [`evtx`](https://github.com/omerbenamram/evtx) 命令列工具 `evtx_dump`（放在 `PATH`，或用 `--evtx-dump /path/to/evtx_dump` 指定）。核心腳本無第三方 Python 套件；畫圖需要 Pillow，重畫 §4.1 速查表圖片另需安裝 Google Chrome／Chromium（或設 `CHROME_BIN`），深入 XPath 驗證需要 lxml。
 
 ```bash
 # 1) 安裝相依（只有畫圖/Pillow、XPath/lxml 需要；見 requirements.txt）
@@ -84,7 +90,12 @@ python3 scripts/make_fig1.py
 # 生成 analysis/channel_eid_stats.json、analysis/article1_metrics.json、
 # medium/assets/fig1_named_channel_volume.png
 
-# 5) 重驗文章一比對語料的主張（BITS、1102、WMI、PsExec、7036、時間範圍等）
+# 5) 由 analysis/quick_reference_table.json 重畫 §4.1 中英文速查表圖片
+python3 scripts/make_quick_reference_figure.py
+# 生成 medium/assets/fig_quick_reference_en.png、
+# medium/assets/fig_quick_reference_zh.png
+
+# 6) 重驗文章一比對語料的主張（BITS、1102、WMI、PsExec、7036、時間範圍等）
 python3 scripts/validate_article_claims.py --parsed parsed \
   --out analysis/article1_claim_checks.json
 # 預期輸出：34/34 checks passed
