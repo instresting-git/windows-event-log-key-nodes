@@ -1,0 +1,141 @@
+{
+  "passed": 27,
+  "total": 27,
+  "checks": [
+    {
+      "name": "278 parsed files",
+      "passed": true,
+      "detail": "278"
+    },
+    {
+      "name": "37,364 records",
+      "passed": true,
+      "detail": "37364"
+    },
+    {
+      "name": "named-channel counts",
+      "passed": true,
+      "detail": "{'sysmon': 3241, 'security': 1577, 'bits': 1548}"
+    },
+    {
+      "name": "BITS is 29 records below Security",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "name": "account events present in corpus",
+      "passed": true,
+      "detail": "{4720: 2, 4724: 2, 4726: 0, 4728: 0, 4732: 2, 4738: 5, 4741: 1, 4742: 8, 4756: 0, 4781: 2, 4103: 0}"
+    },
+    {
+      "name": "4726/4728/4756 and 4103 are absent",
+      "passed": true,
+      "detail": "{4720: 2, 4724: 2, 4726: 0, 4728: 0, 4732: 2, 4738: 5, 4741: 1, 4742: 8, 4756: 0, 4781: 2, 4103: 0}"
+    },
+    {
+      "name": "Security Level is 0 except 24x 1102 at Level 4",
+      "passed": true,
+      "detail": "{4: 24, 0: 1553}"
+    },
+    {
+      "name": "all Security System.Security UserID values are empty",
+      "passed": true,
+      "detail": "1577"
+    },
+    {
+      "name": "24x 1102, all first record in their file",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "name": "1102: 20 next RIDs are RID+1; remaining 4 still precede attack events",
+      "passed": true,
+      "detail": "{'rid_plus_1': 20, 'next_bad': []}"
+    },
+    {
+      "name": "BITS 3/4/59/60/61 counts",
+      "passed": true,
+      "detail": "{3: 257, 4: 126, 59: 165, 60: 132, 61: 492}"
+    },
+    {
+      "name": "BITS EID 3 and 4 contain no url field",
+      "passed": true,
+      "detail": "{'eid3': 257, 'eid4': 126}"
+    },
+    {
+      "name": "BITS EID 3 has 2 alternate string-field records",
+      "passed": true,
+      "detail": "[(('jobId', 'jobOwner', 'jobTitle', 'processId', 'processPath'), 255), (('string', 'string2', 'string3'), 2)]"
+    },
+    {
+      "name": "BITS EID 61 has url/name/transferId but no NotifyCmdLine",
+      "passed": true,
+      "detail": "492"
+    },
+    {
+      "name": "persist_bitsadmin: 59/60 url is local cmd.exe, names backdoor/hola",
+      "passed": true,
+      "detail": "[(59, 'backdoor', 'C:\\\\Windows\\\\system32\\\\cmd.exe'), (60, 'backdoor', 'C:\\\\Windows\\\\system32\\\\cmd.exe'), (59, 'hola', 'C:\\\\Windows\\\\system32\\\\cmd.exe'), (60, 'hola', 'C:\\\\Windows\\\\system32\\\\cmd.exe')]"
+    },
+    {
+      "name": "setnotifycmdline Sysmon EID 1 occurs in a separate sample, not persist_bitsadmin",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "4 PSEXESVC.exe Sysmon 1 records, none with '-service'",
+      "passed": true,
+      "detail": "['C:\\\\WINDOWS\\\\PSEXESVC.exe', '\"C:\\\\Windows\\\\PSEXESVC.exe\" ', '\"C:\\\\Windows\\\\PSEXESVC.exe\" ', 'C:\\\\Windows\\\\PSEXESVC.exe']"
+    },
+    {
+      "name": "one PSEXESVC launch has ParentImage services.exe",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "WMI 20 has Operation/User/Name/Type/Destination and no CommandLine/Script fields",
+      "passed": true,
+      "detail": "Counter({'Command Line': 4, 'Script': 1})"
+    },
+    {
+      "name": "0x147a is one Frida helper -> TeamViewer.exe record, not a normal tool",
+      "passed": true,
+      "detail": "[('C:\\\\Users\\\\bouss\\\\AppData\\\\Local\\\\Temp\\\\frida-b4f3ceb41e16327436594aec059ee5d5\\\\frida-winjector-helper-32.exe', 'C:\\\\Program Files (x86)\\\\TeamViewer\\\\TeamViewer.exe')]"
+    },
+    {
+      "name": "samba appears in 0 Sysmon events",
+      "passed": true,
+      "detail": "3241"
+    },
+    {
+      "name": "cryptdll.dll loaded under T1003 RuleName",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "wlanapi.dll loaded under T1003 RuleName",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "System 7036: 6 records; hex -> UTF-16LE WerSvc/4 (running), wisvc/1 (stopped), wisvc/4",
+      "passed": true,
+      "detail": "[('Windows Error Reporting Service', 'running', 'WerSvc/4'), ('Windows Insider Service', 'running', 'wisvc/4'), ('Windows Event Log', 'running', 'EventLog/4'), ('Time Broker', 'running', 'TimeBrokerSvc/4'), ('TCP/IP NetBIOS Helper', 'running', 'lmhosts/4'), ('Windows Insider Service', 'stopped', 'wisvc/1')]"
+    },
+    {
+      "name": "Base64 example matches raw XML representation",
+      "passed": true,
+      "detail": "5700650072005300760063002F0034000000"
+    },
+    {
+      "name": "earliest event: 2017-06-09 Security 4794 in DSRM sample",
+      "passed": true,
+      "detail": "('2017-06-09T19:21:26.9686699Z', 'Credential Access/4794_DSRM_password_change_t1098.evtx')"
+    },
+    {
+      "name": "latest event: 2023-01-24 Security 4799 in group-enumeration sample",
+      "passed": true,
+      "detail": "('2023-01-24T11:54:42.8999934Z', 'Discovery/4799_remote_local_groups_enumeration.evtx')"
+    }
+  ]
+}
