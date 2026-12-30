@@ -179,6 +179,26 @@ Finally, do not treat “Event ID” as the only coordinate. A complete node usu
 
 *Quick-reference table image (English). Field names and observed values come from the 278 EVTX files and 37,364 events in this corpus.*
 
+Text version of the table (same content as the image above):
+
+| Node | Key fields / observed values | Detection use and notes |
+|---|---|---|
+| Sysmon 1 | `Image`, `CommandLine`, `ParentImage`, `User`, `Hashes` | Process lineage and command line; do not rely on `RuleName` |
+| Sysmon 10 | `TargetImage='…\lsass.exe'`, `GrantedAccess`, `SourceImage`, `CallTrace` | LSASS access; use a bitmask, not only `0x1fffff` |
+| Sysmon 12/13 | `EventType`, `TargetObject` (Run / IFEO `Debugger` / Winlogon `Shell` / AppInit / LSA / SSP), `Details` | Registry persistence; `DeleteValue` has no `Details`; default values end with `\(Default)` |
+| Security 4688 | `NewProcessName`, `ParentProcessName` | `CommandLine` is empty throughout this corpus; complement with Sysmon 1 |
+| Security 4662 | `ObjectServer='DS'`, `AccessMask='0x100'`, DCSync GUIDs in `Properties` | DCSync; requires SACL; exclude computer accounts ending in `$` |
+| Security 4698/4702 | `TaskName` (such as `\CYAlyNSS`), `TaskContent` | Scheduled-task persistence; requires the “Other Object Access” SACL |
+| Security 5140/5145 | `ShareName='\\*\ADMIN$'`, `ShareLocalPath='\??\C:\Windows'`, `RelativeTargetName`, `SubjectUserName`, `IpAddress` | Lateral file access; 5145 has 958 records in this corpus and needs multi-field correlation and baselines |
+| Security 1102/System 104 | `UserData/*/SubjectUserName`, `SubjectDomainName`, `SubjectUserSid`, `SubjectLogonId` (in this corpus) | Anti-forensic log clearing; however, all 24 1102 records here are at file start and represent a collection boundary |
+| System 7045 | `ServiceName`, `ImagePath`, `ServiceType`, `StartType`, `AccountName` | Service installation; correlate with 7036 and Sysmon 1/13 |
+| System 7036 | `param1`, `param2`, `Binary` suffix `/4` running, `/1` stopped | Service state; `wisvc` with `/1` has caused misreads |
+| PowerShell 4104 | `ScriptBlockText`, `ScriptBlockId`, `MessageNumber`, `MessageTotal`, `Path` | Full script content; classic 800 has no script body |
+| BITS 59/60/61 | `transferId`, `ActivityID`; `url`/`name` on 59/60; 3/4 have no `url`; 61 has no `NotifyCmdLine` | For ordinary downloads inspect 59/60; in `persist_bitsadmin`, 59/60 `url` points to local `cmd.exe` (the notify target), and the command line is in Sysmon 1 |
+| MSSQL 15457/18456 | Unnamed `Data[1]`/`Data[2]`/`Data[3]`; 18456 `Level=0`, `Qualifiers=49152` | `xp_cmdshell` configuration change, logon failure; cannot hard-filter with `Data[@Name]` or `Level=4` |
+| RDP 1149 + RdpCoreTS + 4624 | 1149 `Param1` (account) / `Param2` (workstation) / `Param3` (IP); 4624 `LogonType=10` | Network authentication ≠ interactive logon; inspect together |
+| ETW-RPC EID 5/6 | `InterfaceUuid`, `ProcNum`, `Endpoint`, `Protocol`, `NetworkAddress` | PetitPotam: EFSR `ProcNum=0`; ZeroLogon: MS-NRPC `ProcNum=4/15/30` |
+
 ### 4.2 XPath Starting Points
 
 The following two queries are conservative **starting points** that can be used directly in a Windows Event Viewer custom view or `Get-WinEvent -FilterXPath`. They are not complete detection rules; production rules still need exclusions, time windows, and baselines.
