@@ -1,0 +1,5841 @@
+[
+  {
+    "channel": "Application",
+    "provider": "ESENT",
+    "event_id": "325",
+    "guids": [],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "1",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ],
+    "all_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "ESENT",
+    "event_id": "326",
+    "guids": [],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "1",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ],
+    "all_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "ESENT",
+    "event_id": "327",
+    "guids": [],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "1",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ],
+    "all_files": [
+      "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MSSQL$SQLEXPRESS",
+    "event_id": "15281",
+    "guids": [],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "2",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/MSSQL_15281_xp_cmdshell_exec_failed_attempt.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/MSSQL_15281_xp_cmdshell_exec_failed_attempt.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MSSQLSERVER",
+    "event_id": "15457",
+    "guids": [],
+    "files": 2,
+    "records": 8,
+    "tasks": [
+      [
+        "2",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Defense Evasion/DE_xp_cmdshell_enabled_MSSQL_EID_15457.evtx",
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ],
+    "all_files": [
+      "Defense Evasion/DE_xp_cmdshell_enabled_MSSQL_EID_15457.evtx",
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MSSQLSERVER",
+    "event_id": "18454",
+    "guids": [],
+    "files": 1,
+    "records": 4,
+    "tasks": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MSSQLSERVER",
+    "event_id": "18456",
+    "guids": [],
+    "files": 1,
+    "records": 10,
+    "tasks": [
+      [
+        "4",
+        10
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        10
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        10
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/MSSQL_multiple_failed_logon_EventID_18456.evtx"
+    ],
+    "all_files": [
+      "Credential Access/MSSQL_multiple_failed_logon_EventID_18456.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MSSQLSERVER",
+    "event_id": "33205",
+    "guids": [],
+    "files": 1,
+    "records": 13,
+    "tasks": [
+      [
+        "4",
+        12
+      ],
+      [
+        "5",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        13
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        13
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "Microsoft-Windows-ProcessExitMonitor",
+    "event_id": "3001",
+    "guids": [
+      "{FD771D53-8492-4057-8E35-8C02813AF49B}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/LsassSilentProcessExit_process_exit_monitor_3001_lsass.evtx"
+    ],
+    "all_files": [
+      "Credential Access/LsassSilentProcessExit_process_exit_monitor_3001_lsass.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "Microsoft-Windows-Security-SPP",
+    "event_id": "1040",
+    "guids": [
+      "{E23B33B0-C8C9-472C-A5F9-F2BDFEA0F156}"
+    ],
+    "files": 1,
+    "records": 3,
+    "tasks": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ],
+    "all_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MsiInstaller",
+    "event_id": "1040",
+    "guids": [],
+    "files": 1,
+    "records": 173,
+    "tasks": [
+      [
+        "0",
+        173
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        173
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        173
+      ]
+    ],
+    "sample_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ],
+    "all_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "MsiInstaller",
+    "event_id": "1042",
+    "guids": [],
+    "files": 1,
+    "records": 173,
+    "tasks": [
+      [
+        "0",
+        173
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        173
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        173
+      ]
+    ],
+    "sample_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ],
+    "all_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ]
+  },
+  {
+    "channel": "Application",
+    "provider": "Office Software Protection Platform Service",
+    "event_id": "1040",
+    "guids": [],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ],
+    "all_files": [
+      "Execution/rogue_msi_url_1040_1042.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "",
+    "event_id": "0",
+    "guids": [
+      "{68fdd900-4a3e-11d1-84f4-0000f80464e3}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "80",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "1",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 1,
+    "records": 8,
+    "tasks": [
+      [
+        "1",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "2",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "2",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "14",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 1,
+    "records": 39,
+    "tasks": [
+      [
+        "4",
+        39
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        39
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        39
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "16",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "5",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 1,
+    "records": 14508,
+    "tasks": [
+      [
+        "1",
+        14508
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        14508
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        14508
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "6",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 2,
+    "records": 14965,
+    "tasks": [
+      [
+        "2",
+        14965
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        14965
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        14965
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx",
+      "Credential Access/etw_rpc_zerologon.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx",
+      "Credential Access/etw_rpc_zerologon.evtx"
+    ]
+  },
+  {
+    "channel": "ETW-RAW (System.Channel missing)",
+    "provider": "Microsoft-Windows-RPC",
+    "event_id": "9",
+    "guids": [
+      "{6ad52b32-d609-4be9-ae07-ce8dae937e39}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "5",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Application-Experience/Program-Compatibility-Assistant",
+    "provider": "Microsoft-Windows-Program-Compatibility-Assistant",
+    "event_id": "17",
+    "guids": [
+      "{4cb314df-c11f-47d7-9c04-65fb0051561b}"
+    ],
+    "files": 1,
+    "records": 4,
+    "tasks": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Execution/Exec_via_cpl_Application_Experience_EventID_17_ControlPanelApplet.evtx"
+    ],
+    "all_files": [
+      "Execution/Exec_via_cpl_Application_Experience_EventID_17_ControlPanelApplet.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Application-Experience/Program-Telemetry",
+    "provider": "Microsoft-Windows-Application-Experience",
+    "event_id": "500",
+    "guids": [
+      "{eef54e71-0661-422d-9a98-82fd4940b820}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Persistence/Persistence_Shime_Microsoft-Windows-Application-Experience_Program-Telemetry_500.evtx"
+    ],
+    "all_files": [
+      "Persistence/Persistence_Shime_Microsoft-Windows-Application-Experience_Program-Telemetry_500.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "209",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 2,
+    "records": 102,
+    "tasks": [
+      [
+        "0",
+        102
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        102
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        102
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "3",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 3,
+    "records": 257,
+    "tasks": [
+      [
+        "0",
+        257
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        257
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        257
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "306",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 1,
+    "records": 150,
+    "tasks": [
+      [
+        "0",
+        150
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        150
+      ]
+    ],
+    "levels": [
+      [
+        "5",
+        150
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "310",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 1,
+    "records": 40,
+    "tasks": [
+      [
+        "0",
+        40
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        40
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        40
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "4",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 2,
+    "records": 126,
+    "tasks": [
+      [
+        "0",
+        126
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        126
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        126
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "5",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 1,
+    "records": 84,
+    "tasks": [
+      [
+        "0",
+        84
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        84
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        84
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "59",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 3,
+    "records": 165,
+    "tasks": [
+      [
+        "0",
+        165
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        165
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        165
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "60",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 3,
+    "records": 132,
+    "tasks": [
+      [
+        "0",
+        132
+      ]
+    ],
+    "opcodes": [
+      [
+        "2",
+        132
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        132
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx",
+      "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+      "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Bits-Client/Operational",
+    "provider": "Microsoft-Windows-Bits-Client",
+    "event_id": "61",
+    "guids": [
+      "{ef1cc15b-46c1-414e-bb95-e76b077bd51e}"
+    ],
+    "files": 1,
+    "records": 492,
+    "tasks": [
+      [
+        "0",
+        492
+      ]
+    ],
+    "opcodes": [
+      [
+        "2",
+        492
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        492
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ],
+    "all_files": [
+      "Command and Control/bits_openvpn.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-PowerShell/Operational",
+    "provider": "Microsoft-Windows-PowerShell",
+    "event_id": "40961",
+    "guids": [
+      "{a0c1853b-5c40-4b15-8766-3cf1c58f985a}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "1",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-PowerShell/Operational",
+    "provider": "Microsoft-Windows-PowerShell",
+    "event_id": "40962",
+    "guids": [
+      "{a0c1853b-5c40-4b15-8766-3cf1c58f985a}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "2",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-PowerShell/Operational",
+    "provider": "Microsoft-Windows-PowerShell",
+    "event_id": "4104",
+    "guids": [
+      "{a0c1853b-5c40-4b15-8766-3cf1c58f985a}"
+    ],
+    "files": 3,
+    "records": 4,
+    "tasks": [
+      [
+        "2",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        3
+      ],
+      [
+        "5",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx",
+      "Credential Access/phish_windows_credentials_powershell_scriptblockLog_4104.evtx",
+      "Other/emotet/exec_emotet_ps_4104.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx",
+      "Credential Access/phish_windows_credentials_powershell_scriptblockLog_4104.evtx",
+      "Other/emotet/exec_emotet_ps_4104.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-PowerShell/Operational",
+    "provider": "Microsoft-Windows-PowerShell",
+    "event_id": "53504",
+    "guids": [
+      "{a0c1853b-5c40-4b15-8766-3cf1c58f985a}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "111",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "10",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "100",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "101",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 10,
+    "tasks": [
+      [
+        "4",
+        10
+      ]
+    ],
+    "opcodes": [
+      [
+        "16",
+        10
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        10
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "102",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "17",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "103",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "17",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "104",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 2,
+    "records": 28,
+    "tasks": [
+      [
+        "4",
+        28
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        28
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        28
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/DFIR_RDP_Client_TimeZone_RdpCoreTs_104_example.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/DFIR_RDP_Client_TimeZone_RdpCoreTs_104_example.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "107",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "17",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "129",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 8,
+    "tasks": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "18",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "130",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 4,
+    "tasks": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "131",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 2,
+    "records": 38,
+    "tasks": [
+      [
+        "4",
+        38
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        38
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        38
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "132",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 122,
+    "tasks": [
+      [
+        "4",
+        122
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        122
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        122
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "135",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 18,
+    "tasks": [
+      [
+        "4",
+        18
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        18
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        18
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "141",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "11",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "142",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 11,
+    "tasks": [
+      [
+        "4",
+        11
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        11
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        11
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "143",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 27,
+    "tasks": [
+      [
+        "4",
+        27
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        27
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        27
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "145",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "148",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 169,
+    "tasks": [
+      [
+        "4",
+        169
+      ]
+    ],
+    "opcodes": [
+      [
+        "17",
+        169
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        169
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "162",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 4,
+    "tasks": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "163",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 3,
+    "tasks": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "168",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 2,
+    "records": 13,
+    "tasks": [
+      [
+        "4",
+        13
+      ]
+    ],
+    "opcodes": [
+      [
+        "11",
+        13
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        13
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "169",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "226",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "227",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 40,
+    "tasks": [
+      [
+        "4",
+        40
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        40
+      ]
+    ],
+    "levels": [
+      [
+        "2",
+        40
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "228",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 8,
+    "tasks": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "229",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 6,
+    "tasks": [
+      [
+        "4",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "19",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        6
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "258",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "21",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "33",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "11",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "65",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 12,
+    "tasks": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "66",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 8,
+    "tasks": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "68",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 2,
+    "records": 13,
+    "tasks": [
+      [
+        "4",
+        13
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        13
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        13
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "70",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "71",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "72",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 147,
+    "tasks": [
+      [
+        "4",
+        147
+      ]
+    ],
+    "opcodes": [
+      [
+        "13",
+        147
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        147
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+    "provider": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS",
+    "event_id": "98",
+    "guids": [
+      "{1139c61b-b549-4251-8ed3-27250a1edec8}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "15",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ],
+    "all_files": [
+      "Other/rdpcorets_148_mst120_bluekeep_rpdscan_full.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "1",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 146,
+    "records": 1491,
+    "tasks": [
+      [
+        "1",
+        1491
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1491
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1491
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/discovery_sysmon_1_iis_pwd_and_config_discovery_appcmd.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Credential Access/sysmon_10_11_outlfank_dumpert_and_andrewspecial_memdump.evtx",
+      "Credential Access/sysmon_10_1_memdump_comsvcs_minidump.evtx",
+      "Credential Access/sysmon_13_keylogger_directx.evtx",
+      "Credential Access/sysmon_rdrleakdiag_lsass_dump.evtx",
+      "Credential Access/tutto_malseclogon.evtx",
+      "Defense Evasion/DE_BYOV_Zam64_CA_Memdump_sysmon_7_10.evtx",
+      "Defense Evasion/DE_EventLog_Service_Crashed.evtx",
+      "Defense Evasion/DE_ProcessHerpaderping_Sysmon_11_10_1_7.evtx",
+      "Defense Evasion/DE_UAC_Disabled_Sysmon_12_13.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Defense Evasion/Sysmon 7  Update Session Orchestrator Dll Hijack.evtx",
+      "Defense Evasion/Sysmon 7 dllhijack_cdpsshims_CDPSvc.evtx",
+      "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+      "Defense Evasion/de_hiding_files_via_attrib_cmdlet.evtx",
+      "Defense Evasion/de_portforward_netsh_rdp_sysmon_13_1.evtx",
+      "Defense Evasion/evasion_codeinj_odzhan_conhost_sysmon_10_1.evtx",
+      "Defense Evasion/evasion_codeinj_odzhan_spoolsv_sysmon_10_1.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Defense Evasion/sideloading_wwlib_sysmon_7_1_11.evtx",
+      "Defense Evasion/sysmon_10_1_ppid_spoofing.evtx",
+      "Defense Evasion/sysmon_13_rdp_settings_tampering.evtx",
+      "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx",
+      "Execution/Sysmon_Exec_CompiledHTML.evtx",
+      "Execution/Sysmon_meterpreter_ReflectivePEInjection_to_notepad_.evtx",
+      "Execution/evasion_execution_imageload_wuauclt_lolbas.evtx",
+      "Execution/exec_driveby_cve-2018-15982_sysmon_1_10.evtx",
+      "Execution/exec_msxsl_xsl_sysmon_1_7.evtx",
+      "Execution/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+      "Execution/exec_sysmon_1_11_lolbin_rundll32_openurl_FileProtocolHandler.evtx",
+      "Execution/exec_sysmon_1_11_lolbin_rundll32_shdocvw_openurl.evtx",
+      "Execution/exec_sysmon_1_11_lolbin_rundll32_zipfldr_RouteTheCall.evtx",
+      "Execution/exec_sysmon_1_7_jscript9_defense_evasion.evtx",
+      "Execution/exec_sysmon_1_ftp.evtx",
+      "Execution/exec_sysmon_1_lolbin_pcalua.evtx",
+      "Execution/exec_sysmon_1_lolbin_renamed_regsvr32_scrobj.evtx",
+      "Execution/exec_sysmon_1_lolbin_rundll32_advpack_RegisterOCX.evtx",
+      "Execution/exec_sysmon_1_rundll32_pcwutl_LaunchApplication.evtx",
+      "Execution/exec_sysmon_lobin_regsvr32_sct.evtx",
+      "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+      "Execution/execution_evasion_visual_studio_prebuild_event.evtx",
+      "Execution/revshell_cmd_svchost_sysmon_1.evtx",
+      "Execution/susp_explorer_exec.evtx",
+      "Execution/susp_explorer_exec_root_cmdline_@rimpq_@CyberRaiju.evtx",
+      "Execution/sysmon_11_1_lolbas_downldr_desktopimgdownldr.evtx",
+      "Execution/sysmon_1_11_rundll32_cpl_ostap.evtx",
+      "Execution/sysmon_exec_from_vss_persistence.evtx",
+      "Execution/sysmon_lolbas_rundll32_zipfldr_routethecall_shell.evtx",
+      "Execution/sysmon_lolbin_bohops_vshadow_exec.evtx",
+      "Execution/sysmon_mshta_sharpshooter_stageless_meterpreter.evtx",
+      "Execution/sysmon_vbs_sharpshooter_stageless_meterpreter.evtx",
+      "Execution/sysmon_zipexec.evtx",
+      "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+      "Lateral Movement/LM_DCOM_MSHTA_LethalHTA_Sysmon_3_1.evtx",
+      "Lateral Movement/LM_PowershellRemoting_sysmon_1_wsmprovhost.evtx",
+      "Lateral Movement/LM_impacket_docmexec_mmc_sysmon_01.evtx",
+      "Lateral Movement/LM_sysmon_1_12_13_3_tsclient_SharpRdp.evtx",
+      "Lateral Movement/LM_sysmon_3_12_13_1_SharpRDP.evtx",
+      "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+      "Lateral Movement/LM_typical_IIS_webshell_sysmon_1_10_traces.evtx",
+      "Lateral Movement/LM_winrm_exec_sysmon_1_winrshost.evtx",
+      "Lateral Movement/LM_wmi_PoisonHandler_Mr-Un1k0d3r_sysmon_1_13.evtx",
+      "Lateral Movement/LM_wmiexec_impacket_sysmon_whoami.evtx",
+      "Lateral Movement/lm_remote_registry_sysmon_1_13_3.evtx",
+      "Lateral Movement/lm_sysmon_18_remshell_over_namedpipe.evtx",
+      "Lateral Movement/powercat_revShell_sysmon_1_3.evtx",
+      "Lateral Movement/remote_file_copy_system_proc_file_write_sysmon_11.evtx",
+      "Lateral Movement/sharprdp_sysmon_7_mstscax.dll.evtx",
+      "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+      "Lateral Movement/sysmon_1_exec_via_sql_xpcmdshell.evtx",
+      "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+      "Other/emotet/exec_emotet_sysmon_1.evtx",
+      "Other/maldoc_mshta_via_shellbrowserwind_rundll32.evtx",
+      "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+      "Persistence/persistence_SilentProcessExit_ImageHijack_sysmon_13_1.evtx",
+      "Persistence/persistence_accessibility_features_osk_sysmon1.evtx",
+      "Persistence/persistence_sysmon_11_13_1_shime_appfix.evtx",
+      "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+      "Persistence/sysmon_1_persist_bitsjob_SetNotifyCmdLine.evtx",
+      "Persistence/sysmon_1_smss_child_proc_bootexecute_setupexecute.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Persistence/wmighost_sysmon_20_21_1.evtx",
+      "Privilege Escalation/CVE-2020-0796_SMBV3Ghost_LocalPrivEsc_Sysmon_3_1_10.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx",
+      "Privilege Escalation/RogueWinRM.evtx",
+      "Privilege Escalation/Sysmon_13_1_UACBypass_SDCLTBypass.evtx",
+      "Privilege Escalation/Sysmon_13_1_UAC_Bypass_EventVwrBypass.evtx",
+      "Privilege Escalation/Sysmon_UACME_22.evtx",
+      "Privilege Escalation/Sysmon_UACME_23.evtx",
+      "Privilege Escalation/Sysmon_UACME_30.evtx",
+      "Privilege Escalation/Sysmon_UACME_32.evtx",
+      "Privilege Escalation/Sysmon_UACME_33.evtx",
+      "Privilege Escalation/Sysmon_UACME_34.evtx",
+      "Privilege Escalation/Sysmon_UACME_36_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_37_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_38.evtx",
+      "Privilege Escalation/Sysmon_UACME_39.evtx",
+      "Privilege Escalation/Sysmon_UACME_41.evtx",
+      "Privilege Escalation/Sysmon_UACME_43.evtx",
+      "Privilege Escalation/Sysmon_UACME_45.evtx",
+      "Privilege Escalation/Sysmon_UACME_53.evtx",
+      "Privilege Escalation/Sysmon_UACME_54.evtx",
+      "Privilege Escalation/Sysmon_UACME_56.evtx",
+      "Privilege Escalation/Sysmon_UACME_63.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/Sysmon_uacme_58.evtx",
+      "Privilege Escalation/UACME_59_Sysmon.evtx",
+      "Privilege Escalation/UACME_61_Changepk.evtx",
+      "Privilege Escalation/eop_appcontainer_il_broker_filewrite.evtx",
+      "Privilege Escalation/privesc_roguepotato_sysmon_17_18.evtx",
+      "Privilege Escalation/privesc_rotten_potato_from_webshell_metasploit_sysmon_1_8_3.evtx",
+      "Privilege Escalation/privesc_seimpersonate_tosys_spoolsv_sysmon_17_18.evtx",
+      "Privilege Escalation/privesc_spoolfool_mahdihtm_sysmon_1_11_7_13.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+      "Privilege Escalation/privesc_sysmon_cve_20201030_spooler.evtx",
+      "Privilege Escalation/privesc_unquoted_svc_sysmon_1_11.evtx",
+      "Privilege Escalation/sysmon_11_1_15_WScriptBypassUAC.evtx",
+      "Privilege Escalation/sysmon_11_1_7_uacbypass_cliconfg.evtx",
+      "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx",
+      "Privilege Escalation/sysmon_13_1_12_11_perfmonUACBypass.evtx",
+      "Privilege Escalation/sysmon_13_1_compmgmtlauncherUACBypass.evtx",
+      "Privilege Escalation/sysmon_13_1_meterpreter_getsystem_NamedPipeImpersonation.evtx",
+      "Privilege Escalation/sysmon_1_11_exec_as_system_via_schedtask.evtx",
+      "Privilege Escalation/sysmon_1_13_11_cmstp_ini_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_13_UACBypass_AppPath_Control.evtx",
+      "Privilege Escalation/sysmon_1_7_11_mcx2prov_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_11_migwiz.evtx",
+      "Privilege Escalation/sysmon_1_7_11_sysprep_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_elevate_uacbypass_sysprep.evtx",
+      "Privilege Escalation/sysmon_privesc_from_admin_to_system_handle_inheritance.evtx",
+      "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx",
+      "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx",
+      "UACME_59_Sysmon.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "10",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 49,
+    "records": 157,
+    "tasks": [
+      [
+        "10",
+        157
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        157
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        157
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Credential Access/CA_sysmon_hashdump_cmd_meterpreter.evtx",
+      "Credential Access/CA_teamviewer-dumper_sysmon_10.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Credential Access/sysmon_10_11_lsass_memdump.evtx",
+      "Credential Access/sysmon_10_11_outlfank_dumpert_and_andrewspecial_memdump.evtx",
+      "Credential Access/sysmon_10_1_memdump_comsvcs_minidump.evtx",
+      "Credential Access/sysmon_10_lsass_mimikatz_sekurlsa_logonpasswords.evtx",
+      "Credential Access/sysmon_2x10_lsass_with_different_pid_RtlCreateProcessReflection.evtx",
+      "Credential Access/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx",
+      "Credential Access/tutto_malseclogon.evtx",
+      "Defense Evasion/DE_BYOV_Zam64_CA_Memdump_sysmon_7_10.evtx",
+      "Defense Evasion/DE_ProcessHerpaderping_Sysmon_11_10_1_7.evtx",
+      "Defense Evasion/Sysmon_10_Evasion_Suspicious_NtOpenProcess_CallTrace.evtx",
+      "Defense Evasion/de_unmanagedpowershell_psinject_sysmon_7_8_10.evtx",
+      "Defense Evasion/evasion_codeinj_odzhan_conhost_sysmon_10_1.evtx",
+      "Defense Evasion/evasion_codeinj_odzhan_spoolsv_sysmon_10_1.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Defense Evasion/process_suspend_sysmon_10_ga_800.evtx",
+      "Defense Evasion/sysmon_10_1_ppid_spoofing.evtx",
+      "Discovery/discovery_meterpreter_ps_cmd_process_listing_sysmon_10.evtx",
+      "Execution/Sysmon_meterpreter_ReflectivePEInjection_to_notepad_.evtx",
+      "Execution/exec_driveby_cve-2018-15982_sysmon_1_10.evtx",
+      "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+      "Lateral Movement/LM_typical_IIS_webshell_sysmon_1_10_traces.evtx",
+      "Lateral Movement/lm_sysmon_18_remshell_over_namedpipe.evtx",
+      "Lateral Movement/powercat_revShell_sysmon_1_3.evtx",
+      "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Privilege Escalation/CVE-2020-0796_SMBV3Ghost_LocalPrivEsc_Sysmon_3_1_10.evtx",
+      "Privilege Escalation/Sysmon_13_1_UACBypass_SDCLTBypass.evtx",
+      "Privilege Escalation/Sysmon_13_1_UAC_Bypass_EventVwrBypass.evtx",
+      "Privilege Escalation/Sysmon_UACME_22.evtx",
+      "Privilege Escalation/Sysmon_UACME_38.evtx",
+      "Privilege Escalation/Sysmon_UACME_54.evtx",
+      "Privilege Escalation/Sysmon_UACME_63.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/UACME_59_Sysmon.evtx",
+      "Privilege Escalation/privesc_rotten_potato_from_webshell_metasploit_sysmon_1_8_3.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+      "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx",
+      "Privilege Escalation/sysmon_1_7_elevate_uacbypass_sysprep.evtx",
+      "Privilege Escalation/sysmon_privesc_from_admin_to_system_handle_inheritance.evtx",
+      "UACME_59_Sysmon.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "11",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 59,
+    "records": 209,
+    "tasks": [
+      [
+        "11",
+        209
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        209
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        209
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Credential Access/CA_Mimikatz_Memssp_Default_Logs_Sysmon_11.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Credential Access/sysmon_10_11_lsass_memdump.evtx",
+      "Credential Access/sysmon_10_11_outlfank_dumpert_and_andrewspecial_memdump.evtx",
+      "Credential Access/sysmon_10_1_memdump_comsvcs_minidump.evtx",
+      "Credential Access/sysmon_rdrleakdiag_lsass_dump.evtx",
+      "Defense Evasion/DE_ProcessHerpaderping_Sysmon_11_10_1_7.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Defense Evasion/sideloading_wwlib_sysmon_7_1_11.evtx",
+      "Defense Evasion/sysmon_13_rdp_settings_tampering.evtx",
+      "Defense Evasion/sysmon_2_11_evasion_timestomp_MACE.evtx",
+      "Execution/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+      "Execution/exec_sysmon_1_11_lolbin_rundll32_openurl_FileProtocolHandler.evtx",
+      "Execution/exec_sysmon_1_11_lolbin_rundll32_shdocvw_openurl.evtx",
+      "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+      "Execution/execution_evasion_visual_studio_prebuild_event.evtx",
+      "Execution/sysmon_11_1_lolbas_downldr_desktopimgdownldr.evtx",
+      "Execution/sysmon_1_11_rundll32_cpl_ostap.evtx",
+      "Execution/sysmon_exec_from_vss_persistence.evtx",
+      "Execution/sysmon_zipexec.evtx",
+      "Lateral Movement/LM_tsclient_startup_folder.evtx",
+      "Lateral Movement/lateral_movement_startup_3_11.evtx",
+      "Lateral Movement/remote_file_copy_system_proc_file_write_sysmon_11.evtx",
+      "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+      "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+      "Persistence/persistence_sysmon_11_13_1_shime_appfix.evtx",
+      "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+      "Privilege Escalation/Sysmon_UACME_22.evtx",
+      "Privilege Escalation/Sysmon_UACME_23.evtx",
+      "Privilege Escalation/Sysmon_UACME_30.evtx",
+      "Privilege Escalation/Sysmon_UACME_32.evtx",
+      "Privilege Escalation/Sysmon_UACME_36_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_37_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_38.evtx",
+      "Privilege Escalation/Sysmon_UACME_39.evtx",
+      "Privilege Escalation/Sysmon_UACME_54.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/Sysmon_uacme_58.evtx",
+      "Privilege Escalation/eop_appcontainer_il_broker_filewrite.evtx",
+      "Privilege Escalation/privesc_registry_symlink_CVE-2020-1377.evtx",
+      "Privilege Escalation/privesc_spoolfool_mahdihtm_sysmon_1_11_7_13.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+      "Privilege Escalation/privesc_unquoted_svc_sysmon_1_11.evtx",
+      "Privilege Escalation/sysmon_11_1_15_WScriptBypassUAC.evtx",
+      "Privilege Escalation/sysmon_11_1_7_uacbypass_cliconfg.evtx",
+      "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx",
+      "Privilege Escalation/sysmon_13_1_12_11_perfmonUACBypass.evtx",
+      "Privilege Escalation/sysmon_1_11_exec_as_system_via_schedtask.evtx",
+      "Privilege Escalation/sysmon_1_13_11_cmstp_ini_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_11_mcx2prov_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_11_migwiz.evtx",
+      "Privilege Escalation/sysmon_1_7_11_sysprep_uacbypass.evtx",
+      "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "12",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 29,
+    "records": 95,
+    "tasks": [
+      [
+        "12",
+        95
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        95
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        95
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Credential Access/Sysmon13_MachineAccount_Password_Hash_Changed_via_LsarSetSecret.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/rundll32_hollowing_wermgr_masquerading.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Credential Access/Sysmon13_MachineAccount_Password_Hash_Changed_via_LsarSetSecret.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Defense Evasion/DE_Powershell_CLM_Disabled_Sysmon_12.evtx",
+      "Defense Evasion/DE_UAC_Disabled_Sysmon_12_13.evtx",
+      "Defense Evasion/Sysmon_12_DE_AntiForensics_MRU_DeleteKey.evtx",
+      "Defense Evasion/de_PsScriptBlockLogging_disabled_sysmon12_13.evtx",
+      "Lateral Movement/LM_NewShare_Added_Sysmon_12_13.evtx",
+      "Lateral Movement/LM_regsvc_DirectoryServiceExtPt_Lsass_NTDS_AdamXpn.evtx",
+      "Lateral Movement/LM_sysmon_1_12_13_3_tsclient_SharpRdp.evtx",
+      "Lateral Movement/LM_sysmon_3_12_13_1_SharpRDP.evtx",
+      "Lateral Movement/lm_remote_registry_sysmon_1_13_3.evtx",
+      "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+      "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+      "Persistence/persistence_accessibility_features_osk_sysmon1.evtx",
+      "Persistence/sysmon_local_account_creation_and_added_admingroup_12_13.evtx",
+      "Privilege Escalation/Sysmon_UACME_33.evtx",
+      "Privilege Escalation/Sysmon_UACME_34.evtx",
+      "Privilege Escalation/Sysmon_UACME_45.evtx",
+      "Privilege Escalation/Sysmon_UACME_53.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/privesc_registry_symlink_CVE-2020-1377.evtx",
+      "Privilege Escalation/sysmon_13_1_12_11_perfmonUACBypass.evtx",
+      "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx",
+      "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "13",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 60,
+    "records": 223,
+    "tasks": [
+      [
+        "13",
+        223
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        223
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        223
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Credential Access/Sysmon13_MachineAccount_Password_Hash_Changed_via_LsarSetSecret.evtx",
+      "Credential Access/Sysmon_13_Local_Admin_Password_Changed.evtx",
+      "Credential Access/sysmon_13_keylogger_directx.evtx",
+      "Defense Evasion/DE_UAC_Disabled_Sysmon_12_13.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+      "Defense Evasion/de_PsScriptBlockLogging_disabled_sysmon12_13.evtx",
+      "Defense Evasion/de_portforward_netsh_rdp_sysmon_13_1.evtx",
+      "Defense Evasion/de_powershell_execpolicy_changed_sysmon_13.evtx",
+      "Defense Evasion/de_sysmon_13_VBA_Security_AccessVBOM.evtx",
+      "Defense Evasion/sysmon_13_rdp_settings_tampering.evtx",
+      "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx",
+      "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+      "Execution/susp_explorer_exec_root_cmdline_@rimpq_@CyberRaiju.evtx",
+      "Lateral Movement/LM_NewShare_Added_Sysmon_12_13.evtx",
+      "Lateral Movement/LM_add_new_namedpipe_tp_nullsession_registry_turla_like_ttp.evtx",
+      "Lateral Movement/LM_regsvc_DirectoryServiceExtPt_Lsass_NTDS_AdamXpn.evtx",
+      "Lateral Movement/LM_sysmon_1_12_13_3_tsclient_SharpRdp.evtx",
+      "Lateral Movement/LM_sysmon_3_12_13_1_SharpRDP.evtx",
+      "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+      "Lateral Movement/LM_wmi_PoisonHandler_Mr-Un1k0d3r_sysmon_1_13.evtx",
+      "Lateral Movement/lm_remote_registry_sysmon_1_13_3.evtx",
+      "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+      "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+      "Persistence/evasion_persis_hidden_run_keyvalue_sysmon_13.evtx",
+      "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+      "Persistence/persist_turla_outlook_backdoor_comhijack.evtx",
+      "Persistence/persist_valid_account_guest_rid_hijack.evtx",
+      "Persistence/persistence_SilentProcessExit_ImageHijack_sysmon_13_1.evtx",
+      "Persistence/persistence_hidden_local_account_sysmon.evtx",
+      "Persistence/persistence_pendingGPO_sysmon_13.evtx",
+      "Persistence/persistence_startup_UserShellStartup_Folder_Changed_sysmon_13.evtx",
+      "Persistence/persistence_sysmon_11_13_1_shime_appfix.evtx",
+      "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+      "Persistence/sysmon_local_account_creation_and_added_admingroup_12_13.evtx",
+      "Privilege Escalation/PrivEsc_CVE-2020-1313_Sysmon_13_UScheduler_Cmdline.evtx",
+      "Privilege Escalation/Sysmon_13_1_UACBypass_SDCLTBypass.evtx",
+      "Privilege Escalation/Sysmon_13_1_UAC_Bypass_EventVwrBypass.evtx",
+      "Privilege Escalation/Sysmon_UACME_33.evtx",
+      "Privilege Escalation/Sysmon_UACME_34.evtx",
+      "Privilege Escalation/Sysmon_UACME_45.evtx",
+      "Privilege Escalation/Sysmon_UACME_53.evtx",
+      "Privilege Escalation/Sysmon_UACME_56.evtx",
+      "Privilege Escalation/Sysmon_uacme_58.evtx",
+      "Privilege Escalation/UACME_61_Changepk.evtx",
+      "Privilege Escalation/privesc_registry_symlink_CVE-2020-1377.evtx",
+      "Privilege Escalation/privesc_spoolfool_mahdihtm_sysmon_1_11_7_13.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+      "Privilege Escalation/privesc_sysmon_cve_20201030_spooler.evtx",
+      "Privilege Escalation/sysmon_13_1_12_11_perfmonUACBypass.evtx",
+      "Privilege Escalation/sysmon_13_1_compmgmtlauncherUACBypass.evtx",
+      "Privilege Escalation/sysmon_13_1_meterpreter_getsystem_NamedPipeImpersonation.evtx",
+      "Privilege Escalation/sysmon_1_13_11_cmstp_ini_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_13_UACBypass_AppPath_Control.evtx",
+      "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "15",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "15",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/sysmon_11_1_15_WScriptBypassUAC.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/sysmon_11_1_15_WScriptBypassUAC.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "16",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "16",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/babyshark_mimikatz_powershell.evtx"
+    ],
+    "all_files": [
+      "Credential Access/babyshark_mimikatz_powershell.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "17",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 8,
+    "records": 13,
+    "tasks": [
+      [
+        "17",
+        13
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        13
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        13
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/sysmon17_18_kekeo_tsssp_default_np.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/DE_renamed_psexec_service_sysmon_17_18.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx"
+    ],
+    "all_files": [
+      "Credential Access/sysmon17_18_kekeo_tsssp_default_np.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/DE_renamed_psexec_service_sysmon_17_18.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx",
+      "Privilege Escalation/privesc_roguepotato_sysmon_17_18.evtx",
+      "Privilege Escalation/privesc_seimpersonate_tosys_spoolsv_sysmon_17_18.evtx",
+      "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "18",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 16,
+    "records": 48,
+    "tasks": [
+      [
+        "18",
+        48
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        48
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        48
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/sysmon17_18_kekeo_tsssp_default_np.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/DE_renamed_psexec_service_sysmon_17_18.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Discovery/Discovery_Remote_System_NamedPipes_Sysmon_18.evtx"
+    ],
+    "all_files": [
+      "Credential Access/sysmon17_18_kekeo_tsssp_default_np.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/DE_renamed_psexec_service_sysmon_17_18.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Discovery/Discovery_Remote_System_NamedPipes_Sysmon_18.evtx",
+      "Discovery/discovery_enum_shares_target_sysmon_3_18.evtx",
+      "Discovery/discovery_sysmon_18_Invoke_UserHunter_NetSessionEnum_DC-srvsvc.evtx",
+      "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+      "Lateral Movement/LM_regsvc_DirectoryServiceExtPt_Lsass_NTDS_AdamXpn.evtx",
+      "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+      "Lateral Movement/lm_sysmon_18_remshell_over_namedpipe.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx",
+      "Privilege Escalation/privesc_roguepotato_sysmon_17_18.evtx",
+      "Privilege Escalation/privesc_seimpersonate_tosys_spoolsv_sysmon_17_18.evtx",
+      "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "19",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 2,
+    "records": 4,
+    "tasks": [
+      [
+        "19",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "2",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 3,
+    "records": 6,
+    "tasks": [
+      [
+        "2",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        6
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "Defense Evasion/sysmon_2_11_evasion_timestomp_MACE.evtx",
+      "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "Defense Evasion/sysmon_2_11_evasion_timestomp_MACE.evtx",
+      "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "20",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 3,
+    "records": 5,
+    "tasks": [
+      [
+        "20",
+        5
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        5
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Persistence/wmighost_sysmon_20_21_1.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Persistence/wmighost_sysmon_20_21_1.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "21",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 3,
+    "records": 5,
+    "tasks": [
+      [
+        "21",
+        5
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        5
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Persistence/wmighost_sysmon_20_21_1.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+      "Persistence/wmighost_sysmon_20_21_1.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "22",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "22",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/Sysmon_UACME_64.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/Sysmon_UACME_64.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "23",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 1,
+    "records": 3,
+    "tasks": [
+      [
+        "23",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/Sysmon_UACME_64.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/Sysmon_UACME_64.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "3",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 42,
+    "records": 164,
+    "tasks": [
+      [
+        "3",
+        164
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        164
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        164
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Command and Control/tunna_iis_rdp_smb_tunneling_sysmon_3.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Command and Control/tunna_iis_rdp_smb_tunneling_sysmon_3.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx",
+      "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+      "Defense Evasion/Sysmon 7  Update Session Orchestrator Dll Hijack.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Discovery/discovery_enum_shares_target_sysmon_3_18.evtx",
+      "Discovery/discovery_sysmon_3_Invoke_UserHunter_SourceMachine.evtx",
+      "Execution/Sysmon_meterpreter_ReflectivePEInjection_to_notepad_.evtx",
+      "Execution/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+      "Execution/exec_sysmon_lobin_regsvr32_sct.evtx",
+      "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+      "Execution/sysmon_mshta_sharpshooter_stageless_meterpreter.evtx",
+      "Execution/sysmon_vbs_sharpshooter_stageless_meterpreter.evtx",
+      "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+      "Lateral Movement/LM_DCOM_MSHTA_LethalHTA_Sysmon_3_1.evtx",
+      "Lateral Movement/LM_impacket_docmexec_mmc_sysmon_01.evtx",
+      "Lateral Movement/LM_regsvc_DirectoryServiceExtPt_Lsass_NTDS_AdamXpn.evtx",
+      "Lateral Movement/LM_sysmon_1_12_13_3_tsclient_SharpRdp.evtx",
+      "Lateral Movement/LM_sysmon_3_12_13_1_SharpRDP.evtx",
+      "Lateral Movement/LM_sysmon_3_DCOM_ShellBrowserWindow_ShellWindows.evtx",
+      "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+      "Lateral Movement/LM_sysmon_remote_task_src_powershell.evtx",
+      "Lateral Movement/LM_wmiexec_impacket_sysmon_whoami.evtx",
+      "Lateral Movement/lateral_movement_startup_3_11.evtx",
+      "Lateral Movement/lm_remote_registry_sysmon_1_13_3.evtx",
+      "Lateral Movement/lm_sysmon_18_remshell_over_namedpipe.evtx",
+      "Lateral Movement/powercat_revShell_sysmon_1_3.evtx",
+      "Lateral Movement/smb_bi_auth_conn_spoolsample.evtx",
+      "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+      "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+      "Persistence/sysmon_1_persist_bitsjob_SetNotifyCmdLine.evtx",
+      "Privilege Escalation/CVE-2020-0796_SMBV3Ghost_LocalPrivEsc_Sysmon_3_1_10.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx",
+      "Privilege Escalation/RogueWinRM.evtx",
+      "Privilege Escalation/Sysmon_UACME_38.evtx",
+      "Privilege Escalation/privesc_rotten_potato_from_webshell_metasploit_sysmon_1_8_3.evtx",
+      "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "4",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 2,
+    "records": 2,
+    "tasks": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx"
+    ],
+    "all_files": [
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "5",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 27,
+    "records": 46,
+    "tasks": [
+      [
+        "5",
+        46
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        46
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        46
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Defense Evasion/DE_BYOV_Zam64_CA_Memdump_sysmon_7_10.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Defense Evasion/Sysmon 7 dllhijack_cdpsshims_CDPSvc.evtx",
+      "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+      "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/RogueWinRM.evtx",
+      "Privilege Escalation/Sysmon_UACME_22.evtx",
+      "Privilege Escalation/Sysmon_UACME_33.evtx",
+      "Privilege Escalation/Sysmon_UACME_34.evtx",
+      "Privilege Escalation/Sysmon_UACME_36_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_37_FileCreate.evtx",
+      "Privilege Escalation/Sysmon_UACME_41.evtx",
+      "Privilege Escalation/Sysmon_UACME_43.evtx",
+      "Privilege Escalation/Sysmon_UACME_45.evtx",
+      "Privilege Escalation/Sysmon_UACME_53.evtx",
+      "Privilege Escalation/Sysmon_UACME_54.evtx",
+      "Privilege Escalation/Sysmon_UACME_56.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/privesc_seimpersonate_tosys_spoolsv_sysmon_17_18.evtx",
+      "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "6",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 3,
+    "records": 8,
+    "tasks": [
+      [
+        "6",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Discovery/discovery_UEFI_Settings_rweverything_sysmon_6.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Discovery/discovery_UEFI_Settings_rweverything_sysmon_6.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "7",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 47,
+    "records": 654,
+    "tasks": [
+      [
+        "7",
+        654
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        654
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        654
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "AutomatedTestingTools/Malware/sideloading_injection_persistence_run_key.evtx",
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx",
+      "AutomatedTestingTools/panache_sysmon_vs_EDRTestingScript.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/babyshark_mimikatz_powershell.evtx",
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Credential Access/sysmon_10_1_memdump_comsvcs_minidump.evtx",
+      "Defense Evasion/DE_BYOV_Zam64_CA_Memdump_sysmon_7_10.evtx",
+      "Defense Evasion/DE_ProcessHerpaderping_Sysmon_11_10_1_7.evtx",
+      "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+      "Defense Evasion/Sysmon 7  Update Session Orchestrator Dll Hijack.evtx",
+      "Defense Evasion/Sysmon 7 dllhijack_cdpsshims_CDPSvc.evtx",
+      "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+      "Defense Evasion/de_unmanagedpowershell_psinject_sysmon_7_8_10.evtx",
+      "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+      "Defense Evasion/sideloading_wwlib_sysmon_7_1_11.evtx",
+      "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx",
+      "Execution/evasion_execution_imageload_wuauclt_lolbas.evtx",
+      "Execution/exec_msxsl_xsl_sysmon_1_7.evtx",
+      "Execution/exec_sysmon_1_7_jscript9_defense_evasion.evtx",
+      "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+      "Execution/susp_explorer_exec_root_cmdline_@rimpq_@CyberRaiju.evtx",
+      "Execution/sysmon_vbs_sharpshooter_stageless_meterpreter.evtx",
+      "Lateral Movement/LM_ImageLoad_NFSH_Sysmon_7.evtx",
+      "Lateral Movement/LM_sysmon_remote_task_src_powershell.evtx",
+      "Lateral Movement/sharprdp_sysmon_7_mstscax.dll.evtx",
+      "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+      "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+      "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+      "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+      "Privilege Escalation/Sysmon_UACME_22.evtx",
+      "Privilege Escalation/Sysmon_UACME_30.evtx",
+      "Privilege Escalation/Sysmon_UACME_39.evtx",
+      "Privilege Escalation/Sysmon_UACME_63.evtx",
+      "Privilege Escalation/Sysmon_UACME_64.evtx",
+      "Privilege Escalation/privesc_spoolfool_mahdihtm_sysmon_1_11_7_13.evtx",
+      "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+      "Privilege Escalation/privesc_sysmon_cve_20201030_spooler.evtx",
+      "Privilege Escalation/sysmon_11_1_7_uacbypass_cliconfg.evtx",
+      "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx",
+      "Privilege Escalation/sysmon_1_7_11_mcx2prov_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_11_migwiz.evtx",
+      "Privilege Escalation/sysmon_1_7_11_sysprep_uacbypass.evtx",
+      "Privilege Escalation/sysmon_1_7_elevate_uacbypass_sysprep.evtx",
+      "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "provider": "Microsoft-Windows-Sysmon",
+    "event_id": "8",
+    "guids": [
+      "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+    ],
+    "files": 10,
+    "records": 104,
+    "tasks": [
+      [
+        "8",
+        104
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        104
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        104
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/CA_keepass_KeeThief_Get-KeePassDatabaseKey.evtx",
+      "Credential Access/CA_sysmon_hashdump_cmd_meterpreter.evtx",
+      "Credential Access/sysmon_rdrleakdiag_lsass_dump.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/Malware/sideloading_uacbypass_rundll32_injection_c2.evtx",
+      "Credential Access/CA_keefarce_keepass_credump.evtx",
+      "Credential Access/CA_keepass_KeeThief_Get-KeePassDatabaseKey.evtx",
+      "Credential Access/CA_sysmon_hashdump_cmd_meterpreter.evtx",
+      "Credential Access/sysmon_rdrleakdiag_lsass_dump.evtx",
+      "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+      "Defense Evasion/de_unmanagedpowershell_psinject_sysmon_7_8_10.evtx",
+      "Defense Evasion/meterpreter_migrate_to_explorer_sysmon_8.evtx",
+      "Execution/Sysmon_meterpreter_ReflectivePEInjection_to_notepad_.evtx",
+      "Privilege Escalation/privesc_rotten_potato_from_webshell_metasploit_sysmon_1_8_3.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+    "provider": "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "event_id": "1136",
+    "guids": [
+      "{c76baa63-ae81-421c-b425-340b4b24157f}"
+    ],
+    "files": 1,
+    "records": 64,
+    "tasks": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        64
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+    "provider": "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "event_id": "1149",
+    "guids": [
+      "{c76baa63-ae81-421c-b425-340b4b24157f}"
+    ],
+    "files": 1,
+    "records": 11,
+    "tasks": [
+      [
+        "0",
+        11
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        11
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        11
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+    "provider": "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "event_id": "1155",
+    "guids": [
+      "{c76baa63-ae81-421c-b425-340b4b24157f}"
+    ],
+    "files": 1,
+    "records": 64,
+    "tasks": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        64
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+    "provider": "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "event_id": "258",
+    "guids": [
+      "{c76baa63-ae81-421c-b425-340b4b24157f}"
+    ],
+    "files": 1,
+    "records": 64,
+    "tasks": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        64
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        64
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+    "provider": "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "event_id": "261",
+    "guids": [
+      "{c76baa63-ae81-421c-b425-340b4b24157f}"
+    ],
+    "files": 1,
+    "records": 25,
+    "tasks": [
+      [
+        "0",
+        25
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        25
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        25
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-WinRM/Operational",
+    "provider": "Microsoft-Windows-WinRM",
+    "event_id": "169",
+    "guids": [
+      "{a7975c8f-ac13-49f1-87da-5a984a4ab417}"
+    ],
+    "files": 1,
+    "records": 3,
+    "tasks": [
+      [
+        "7",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/RemotePowerShell_MS_Windows-Remote_Management_EventID_169.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/RemotePowerShell_MS_Windows-Remote_Management_EventID_169.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-WinRM/Operational",
+    "provider": "Microsoft-Windows-WinRM",
+    "event_id": "193",
+    "guids": [
+      "{a7975c8f-ac13-49f1-87da-5a984a4ab417}"
+    ],
+    "files": 1,
+    "records": 3,
+    "tasks": [
+      [
+        "8",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/RemotePowerShell_MS_Windows-Remote_Management_EventID_169.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/RemotePowerShell_MS_Windows-Remote_Management_EventID_169.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-WinRM/Operational",
+    "provider": "Microsoft-Windows-WinRM",
+    "event_id": "91",
+    "guids": [
+      "{a7975c8f-ac13-49f1-87da-5a984a4ab417}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "9",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/LM_winrm_target_wrmlogs_91_wsmanShellStarted_poorLog.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/LM_winrm_target_wrmlogs_91_wsmanShellStarted_poorLog.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Windows Defender/Operational",
+    "provider": "Microsoft-Windows-Windows Defender",
+    "event_id": "1116",
+    "guids": [
+      "{11cd958a-c507-4ef3-b3f2-5fd9dfbd2c78}"
+    ],
+    "files": 1,
+    "records": 6,
+    "tasks": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "3",
+        6
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/WinDefender_Events_1117_1116_AtomicRedTeam.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/WinDefender_Events_1117_1116_AtomicRedTeam.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Windows Defender/Operational",
+    "provider": "Microsoft-Windows-Windows Defender",
+    "event_id": "1117",
+    "guids": [
+      "{11cd958a-c507-4ef3-b3f2-5fd9dfbd2c78}"
+    ],
+    "files": 1,
+    "records": 5,
+    "tasks": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        5
+      ]
+    ],
+    "sample_files": [
+      "AutomatedTestingTools/WinDefender_Events_1117_1116_AtomicRedTeam.evtx"
+    ],
+    "all_files": [
+      "AutomatedTestingTools/WinDefender_Events_1117_1116_AtomicRedTeam.evtx"
+    ]
+  },
+  {
+    "channel": "Microsoft-Windows-Winsock-WS2HELP/Operational",
+    "provider": "Microsoft-Windows-Winsock-WS2HELP",
+    "event_id": "1",
+    "guids": [
+      "{d5c25f9a-4d47-493e-9184-40dd397a004d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Persistence/Persistence_Winsock_Catalog Change EventId_1.evtx"
+    ],
+    "all_files": [
+      "Persistence/Persistence_Winsock_Catalog Change EventId_1.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Eventlog",
+    "event_id": "1102",
+    "guids": [
+      "{fc65ddd8-d6ef-4962-83d5-6e5cfe9ce148}"
+    ],
+    "files": 24,
+    "records": 24,
+    "tasks": [
+      [
+        "104",
+        24
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        24
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        24
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/CA_chrome_firefox_opera_4663.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Credential Access/kerberos_pwd_spray_4771.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/CA_chrome_firefox_opera_4663.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Credential Access/kerberos_pwd_spray_4771.evtx",
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Defense Evasion/DE_1102_security_log_cleared.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Discovery/discovery_bloodhound.evtx",
+      "Discovery/discovery_psloggedon.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Lateral Movement/LM_WMIC_4648_rpcss.evtx",
+      "Lateral Movement/net_share_drive_5142.evtx",
+      "Lateral Movement/remote task update 4624 4702 same logonid.evtx",
+      "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+      "Persistence/persistence_security_dcshadow_4742.evtx",
+      "Privilege Escalation/4624 LT3 AnonymousLogon Localhost - JuicyPotato.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx",
+      "Privilege Escalation/Runas_4624_4648_Webshell_CreateProcessAsUserA.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx",
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4611",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "12289",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4624",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 22,
+    "records": 87,
+    "tasks": [
+      [
+        "12544",
+        87
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        87
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        87
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Command and Control/DE_RDP_Tunneling_4624.evtx",
+      "Credential Access/CA_4624_4625_LogonType2_LogonProc_chrome.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Command and Control/DE_RDP_Tunneling_4624.evtx",
+      "Credential Access/CA_4624_4625_LogonType2_LogonProc_chrome.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Credential Access/tutto_malseclogon.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Lateral Movement/LM_WMI_4624_4688_TargetHost.evtx",
+      "Lateral Movement/remote task update 4624 4702 same logonid.evtx",
+      "Privilege Escalation/4624 LT3 AnonymousLogon Localhost - JuicyPotato.evtx",
+      "Privilege Escalation/Invoke_TokenDuplication_UAC_Bypass4624.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx",
+      "Privilege Escalation/Runas_4624_4648_Webshell_CreateProcessAsUserA.evtx",
+      "Privilege Escalation/privesc_KrbRelayUp_windows_4624.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx",
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4625",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "12544",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_4624_4625_LogonType2_LogonProc_chrome.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_4624_4625_LogonType2_LogonProc_chrome.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4627",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 7,
+    "tasks": [
+      [
+        "12554",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx"
+    ],
+    "all_files": [
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4634",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 2,
+    "tasks": [
+      [
+        "12545",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/4624 LT3 AnonymousLogon Localhost - JuicyPotato.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/4624 LT3 AnonymousLogon Localhost - JuicyPotato.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4648",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 7,
+    "tasks": [
+      [
+        "12544",
+        7
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        7
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Lateral Movement/LM_WMIC_4648_rpcss.evtx",
+      "Privilege Escalation/Runas_4624_4648_Webshell_CreateProcessAsUserA.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Lateral Movement/LM_WMIC_4648_rpcss.evtx",
+      "Privilege Escalation/Runas_4624_4648_Webshell_CreateProcessAsUserA.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4656",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "12802",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4658",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "12804",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4661",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 20,
+    "tasks": [
+      [
+        "12803",
+        20
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        20
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        20
+      ]
+    ],
+    "sample_files": [
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ],
+    "all_files": [
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4662",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 5,
+    "records": 33,
+    "tasks": [
+      [
+        "14080",
+        33
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        33
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        33
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/CA_DCSync_4662.evtx",
+      "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+      "Persistence/persistence_security_dcshadow_4742.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/CA_DCSync_4662.evtx",
+      "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+      "Persistence/persistence_security_dcshadow_4742.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4663",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 4,
+    "records": 121,
+    "tasks": [
+      [
+        "12801",
+        116
+      ],
+      [
+        "12800",
+        4
+      ],
+      [
+        "12802",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        121
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        121
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_chrome_firefox_opera_4663.evtx",
+      "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx",
+      "Defense Evasion/DE_1102_security_log_cleared.evtx",
+      "Other/maldoc_mshta_via_shellbrowserwind_rundll32.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_chrome_firefox_opera_4663.evtx",
+      "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx",
+      "Defense Evasion/DE_1102_security_log_cleared.evtx",
+      "Other/maldoc_mshta_via_shellbrowserwind_rundll32.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4672",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 6,
+    "records": 22,
+    "tasks": [
+      [
+        "12548",
+        22
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        22
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        22
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4673",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "13056",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4688",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 8,
+    "records": 42,
+    "tasks": [
+      [
+        "13312",
+        42
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        42
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        42
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/tutto_malseclogon.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Lateral Movement/LM_WMIC_4648_rpcss.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Credential Access/tutto_malseclogon.evtx",
+      "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Lateral Movement/LM_WMIC_4648_rpcss.evtx",
+      "Lateral Movement/LM_WMI_4624_4688_TargetHost.evtx",
+      "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx",
+      "Privilege Escalation/security_4624_4673_token_manip.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4698",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 3,
+    "tasks": [
+      [
+        "12804",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Execution/temp_scheduled_task_4698_4699.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/PrivEsc_SeImpersonatePriv_enabled_back_for_upnp_localsvc_4698.evtx"
+    ],
+    "all_files": [
+      "Execution/temp_scheduled_task_4698_4699.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/PrivEsc_SeImpersonatePriv_enabled_back_for_upnp_localsvc_4698.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4699",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 3,
+    "tasks": [
+      [
+        "12804",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Execution/temp_scheduled_task_4698_4699.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/PrivEsc_SeImpersonatePriv_enabled_back_for_upnp_localsvc_4698.evtx"
+    ],
+    "all_files": [
+      "Execution/temp_scheduled_task_4698_4699.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/PrivEsc_SeImpersonatePriv_enabled_back_for_upnp_localsvc_4698.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4702",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 5,
+    "tasks": [
+      [
+        "12804",
+        5
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Lateral Movement/remote task update 4624 4702 same logonid.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Lateral Movement/remote task update 4624 4702 same logonid.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4703",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 3,
+    "tasks": [
+      [
+        "13317",
+        3
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        3
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/tutto_malseclogon.evtx",
+      "Privilege Escalation/win10_4703_SeDebugPrivilege_enabled.evtx"
+    ],
+    "all_files": [
+      "Credential Access/tutto_malseclogon.evtx",
+      "Privilege Escalation/win10_4703_SeDebugPrivilege_enabled.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4719",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 8,
+    "tasks": [
+      [
+        "13568",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4720",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "13824",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Defense Evasion/DE_Fake_ComputerAccount_4720.evtx"
+    ],
+    "all_files": [
+      "Defense Evasion/DE_Fake_ComputerAccount_4720.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4722",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "13824",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4724",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 2,
+    "tasks": [
+      [
+        "13824",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4732",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "13826",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Persistence/Network_Service_Guest_added_to_admins_4732.evtx"
+    ],
+    "all_files": [
+      "Persistence/Network_Service_Guest_added_to_admins_4732.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4738",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 5,
+    "tasks": [
+      [
+        "13824",
+        5
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        5
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4741",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "13825",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4742",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 4,
+    "records": 8,
+    "tasks": [
+      [
+        "13825",
+        8
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        8
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        8
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Persistence/persistence_security_dcshadow_4742.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+      "Persistence/persistence_security_dcshadow_4742.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4765",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "13824",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/4765_sidhistory_add_t1178.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4768",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 11,
+    "tasks": [
+      [
+        "14339",
+        11
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        11
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        11
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/kerberos_pwd_spray_4771.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Credential Access/kerberos_pwd_spray_4771.evtx",
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4769",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "14337",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4771",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "14339",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/kerberos_pwd_spray_4771.evtx"
+    ],
+    "all_files": [
+      "Credential Access/kerberos_pwd_spray_4771.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4776",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 6,
+    "records": 12,
+    "tasks": [
+      [
+        "14336",
+        12
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        12
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        12
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx"
+    ],
+    "all_files": [
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4781",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "13824",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ],
+    "all_files": [
+      "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4794",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "13824",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/4794_DSRM_password_change_t1098.evtx"
+    ],
+    "all_files": [
+      "Credential Access/4794_DSRM_password_change_t1098.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4798",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 2,
+    "tasks": [
+      [
+        "13824",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Discovery/discovery_local_user_or_group_windows_security_4799_4798.evtx"
+    ],
+    "all_files": [
+      "Discovery/discovery_local_user_or_group_windows_security_4799_4798.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4799",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 6,
+    "tasks": [
+      [
+        "13826",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "sample_files": [
+      "Discovery/4799_remote_local_groups_enumeration.evtx",
+      "Discovery/discovery_local_user_or_group_windows_security_4799_4798.evtx"
+    ],
+    "all_files": [
+      "Discovery/4799_remote_local_groups_enumeration.evtx",
+      "Discovery/discovery_local_user_or_group_windows_security_4799_4798.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4826",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 6,
+    "tasks": [
+      [
+        "13573",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "sample_files": [
+      "Defense Evasion/DE_KernelDebug_and_TestSigning_ON_Security_4826.evtx"
+    ],
+    "all_files": [
+      "Defense Evasion/DE_KernelDebug_and_TestSigning_ON_Security_4826.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "4985",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 4,
+    "tasks": [
+      [
+        "12800",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Defense Evasion/Win_4985_T1186_Process_Doppelganging.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+      "Defense Evasion/Win_4985_T1186_Process_Doppelganging.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5136",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 42,
+    "tasks": [
+      [
+        "14081",
+        42
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        42
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        42
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx"
+    ],
+    "all_files": [
+      "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+      "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+      "Privilege Escalation/privexchange_dirkjan.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5140",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 6,
+    "tasks": [
+      [
+        "12808",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "sample_files": [
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx"
+    ],
+    "all_files": [
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5142",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "12808",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/net_share_drive_5142.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/net_share_drive_5142.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5145",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 15,
+    "records": 958,
+    "tasks": [
+      [
+        "12811",
+        958
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        958
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        958
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/CA_protectedstorage_5145_rpc_masterkey.evtx",
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx"
+    ],
+    "all_files": [
+      "Credential Access/CA_protectedstorage_5145_rpc_masterkey.evtx",
+      "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+      "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+      "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+      "Discovery/discovery_bloodhound.evtx",
+      "Discovery/discovery_psloggedon.evtx",
+      "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+      "Lateral Movement/LM_5145_Remote_FileCopy.evtx",
+      "Lateral Movement/LM_REMCOM_5145_TargetHost.evtx",
+      "Lateral Movement/LM_Remote_Service01_5145_svcctl.evtx",
+      "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+      "Lateral Movement/LM_renamed_psexecsvc_5145.evtx",
+      "Lateral Movement/spoolsample_5145.evtx",
+      "Privilege Escalation/PrivEsc_NetSvc_SessionToken_Retrival_via_localSMB_Auth_5145.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5156",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 3,
+    "records": 92,
+    "tasks": [
+      [
+        "12810",
+        92
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        92
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        92
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Defense Evasion/DE_1102_security_log_cleared.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Defense Evasion/DE_1102_security_log_cleared.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx"
+    ]
+  },
+  {
+    "channel": "Security",
+    "provider": "Microsoft-Windows-Security-Auditing",
+    "event_id": "5158",
+    "guids": [
+      "{54849625-5478-4994-a5ba-3e3b0328c30d}"
+    ],
+    "files": 2,
+    "records": 14,
+    "tasks": [
+      [
+        "12810",
+        14
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        14
+      ]
+    ],
+    "levels": [
+      [
+        "0",
+        14
+      ]
+    ],
+    "sample_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx"
+    ],
+    "all_files": [
+      "Command and Control/DE_RDP_Tunnel_5156.evtx",
+      "Discovery/dicovery_4661_net_group_domain_admins_target.evtx"
+    ]
+  },
+  {
+    "channel": "System",
+    "provider": "Microsoft-Windows-DistributedCOM",
+    "event_id": "10016",
+    "guids": [
+      "{1B562E86-B7AA-4131-BADC-B6F3A001407E}"
+    ],
+    "files": 1,
+    "records": 4,
+    "tasks": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "2",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/LM_dcom_shwnd_shbrwnd_mmc20_failed_traces_system_10016.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/LM_dcom_shwnd_shbrwnd_mmc20_failed_traces_system_10016.evtx"
+    ]
+  },
+  {
+    "channel": "System",
+    "provider": "Microsoft-Windows-Eventlog",
+    "event_id": "104",
+    "guids": [
+      "{fc65ddd8-d6ef-4962-83d5-6e5cfe9ce148}"
+    ],
+    "files": 2,
+    "records": 2,
+    "tasks": [
+      [
+        "104",
+        2
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        2
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        2
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Zerologon_CVE-2020-1472_DFIR_System_NetLogon_Error_EventID_5805.evtx",
+      "Defense Evasion/DE_104_system_log_cleared.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Zerologon_CVE-2020-1472_DFIR_System_NetLogon_Error_EventID_5805.evtx",
+      "Defense Evasion/DE_104_system_log_cleared.evtx"
+    ]
+  },
+  {
+    "channel": "System",
+    "provider": "NETLOGON",
+    "event_id": "5805",
+    "guids": [],
+    "files": 1,
+    "records": 1,
+    "tasks": [
+      [
+        "0",
+        1
+      ]
+    ],
+    "opcodes": [
+      [
+        "None",
+        1
+      ]
+    ],
+    "levels": [
+      [
+        "2",
+        1
+      ]
+    ],
+    "sample_files": [
+      "Credential Access/Zerologon_CVE-2020-1472_DFIR_System_NetLogon_Error_EventID_5805.evtx"
+    ],
+    "all_files": [
+      "Credential Access/Zerologon_CVE-2020-1472_DFIR_System_NetLogon_Error_EventID_5805.evtx"
+    ]
+  },
+  {
+    "channel": "System",
+    "provider": "Service Control Manager",
+    "event_id": "7036",
+    "guids": [
+      "{555908d1-a6d7-4695-8e1e-26931d2012f4}"
+    ],
+    "files": 1,
+    "records": 6,
+    "tasks": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        6
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        6
+      ]
+    ],
+    "sample_files": [
+      "Defense Evasion/DE_WinEventLogSvc_Crash_System_7036.evtx"
+    ],
+    "all_files": [
+      "Defense Evasion/DE_WinEventLogSvc_Crash_System_7036.evtx"
+    ]
+  },
+  {
+    "channel": "System",
+    "provider": "Service Control Manager",
+    "event_id": "7045",
+    "guids": [
+      "{555908d1-a6d7-4695-8e1e-26931d2012f4}"
+    ],
+    "files": 2,
+    "records": 4,
+    "tasks": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Lateral Movement/LM_Remote_Service02_7045.evtx",
+      "Privilege Escalation/System_7045_namedpipe_privesc.evtx"
+    ],
+    "all_files": [
+      "Lateral Movement/LM_Remote_Service02_7045.evtx",
+      "Privilege Escalation/System_7045_namedpipe_privesc.evtx"
+    ]
+  },
+  {
+    "channel": "Windows PowerShell",
+    "provider": "PowerShell",
+    "event_id": "800",
+    "guids": [],
+    "files": 4,
+    "records": 4,
+    "tasks": [
+      [
+        "8",
+        4
+      ]
+    ],
+    "opcodes": [
+      [
+        "0",
+        4
+      ]
+    ],
+    "levels": [
+      [
+        "4",
+        4
+      ]
+    ],
+    "sample_files": [
+      "Other/emotet/exec_emotet_ps_800_get-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_invoke-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_new-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_new-object.evtx"
+    ],
+    "all_files": [
+      "Other/emotet/exec_emotet_ps_800_get-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_invoke-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_new-item.evtx",
+      "Other/emotet/exec_emotet_ps_800_new-object.evtx"
+    ]
+  }
+]

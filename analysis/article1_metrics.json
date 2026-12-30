@@ -1,0 +1,107 @@
+{
+  "source": "https://github.com/sbousseaden/evtx-attack-samples",
+  "upstream_commit": "4ceed2f4706daf601c212a8f91c113dd85349a2c",
+  "decoder": "evtx_dump -o jsonl --separate-json-attributes",
+  "evtx_files": 278,
+  "total_records": 37364,
+  "raw_etw_channel": "ETW-RAW (System.Channel missing)",
+  "raw_etw_records": 29524,
+  "raw_etw_share_pct": 79.0,
+  "named_channel_records": 7840,
+  "log_node_combinations": 150,
+  "parse_failures": 0,
+  "bad_lines": 0,
+  "zero_record_files": 0,
+  "channels": [
+    {
+      "channel": "ETW-RAW (System.Channel missing)",
+      "records": 29524,
+      "files": 2,
+      "is_raw_etw": true
+    },
+    {
+      "channel": "Microsoft-Windows-Sysmon/Operational",
+      "records": 3241,
+      "files": 193,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Security",
+      "records": 1577,
+      "files": 54,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-Bits-Client/Operational",
+      "records": 1548,
+      "files": 3,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational",
+      "records": 794,
+      "files": 3,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Application",
+      "records": 393,
+      "files": 7,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational",
+      "records": 228,
+      "files": 1,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "System",
+      "records": 17,
+      "files": 6,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-Windows Defender/Operational",
+      "records": 11,
+      "files": 1,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-Application-Experience/Program-Telemetry",
+      "records": 7,
+      "files": 1,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-PowerShell/Operational",
+      "records": 7,
+      "files": 3,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-WinRM/Operational",
+      "records": 7,
+      "files": 2,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-Application-Experience/Program-Compatibility-Assistant",
+      "records": 4,
+      "files": 1,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Windows PowerShell",
+      "records": 4,
+      "files": 4,
+      "is_raw_etw": false
+    },
+    {
+      "channel": "Microsoft-Windows-Winsock-WS2HELP/Operational",
+      "records": 2,
+      "files": 1,
+      "is_raw_etw": false
+    }
+  ]
+}

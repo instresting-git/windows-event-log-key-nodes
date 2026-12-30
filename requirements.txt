@@ -1,0 +1,5 @@
+# Core parsing/aggregation scripts use only the Python standard library.
+# Pillow is only needed by scripts/make_fig1.py.
+Pillow>=10.0
+# lxml is only needed by the optional deep XPath validation script.
+lxml>=4.9
