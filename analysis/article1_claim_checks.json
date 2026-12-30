@@ -1,6 +1,6 @@
 {
-  "passed": 27,
-  "total": 27,
+  "passed": 34,
+  "total": 34,
   "checks": [
     {
       "name": "278 parsed files",
@@ -101,6 +101,41 @@
       "name": "0x147a is one Frida helper -> TeamViewer.exe record, not a normal tool",
       "passed": true,
       "detail": "[('C:\\\\Users\\\\bouss\\\\AppData\\\\Local\\\\Temp\\\\frida-b4f3ceb41e16327436594aec059ee5d5\\\\frida-winjector-helper-32.exe', 'C:\\\\Program Files (x86)\\\\TeamViewer\\\\TeamViewer.exe')]"
+    },
+    {
+      "name": "Sysmon 10 LSASS TargetImage: 28 records, all lowercase system32 (25 + 3), none with capitalized System32",
+      "passed": true,
+      "detail": "{'C:\\\\Windows\\\\system32\\\\lsass.exe': 25, 'C:\\\\windows\\\\system32\\\\lsass.exe': 3}"
+    },
+    {
+      "name": "Sysmon 19 EventNamespace is root\\cimv2 (CimV2/cimv2) in all 4 records; names AtomicRedTeam-WMIPersistence-Example and BotFilter82",
+      "passed": true,
+      "detail": "{'namespaces': {'root\\\\CimV2': 2, 'root\\\\cimv2': 2}, 'names': ['AtomicRedTeam-WMIPersistence-Example', 'BotFilter82']}"
+    },
+    {
+      "name": "Security 4662: 33 DS records with %{GUID} ObjectName and no WMI namespace path",
+      "passed": true,
+      "detail": "Counter({'DS': 33})"
+    },
+    {
+      "name": "Security 5136: 42 AD DS ObjectDN records, no WMI namespace path",
+      "passed": true,
+      "detail": "Counter({'groupPolicyContainer': 22, 'domainDNS': 20})"
+    },
+    {
+      "name": "root\\subscription occurs only in Sysmon 1 CommandLine (6) and Sysmon 21 Filter/Consumer (3 events), never Security or Sysmon 19 EventNamespace",
+      "passed": true,
+      "detail": "{'by_eid': {21: 3, 1: 6}, 'fields_ok': True}"
+    },
+    {
+      "name": "4776: 12 NTLM credential validations, every Status is 0x0 (success), not failures",
+      "passed": true,
+      "detail": "Counter({'0x0': 12})"
+    },
+    {
+      "name": "4741 = 1 computer account created (DC012$), 4742 = 8 computer account changed",
+      "passed": true,
+      "detail": "{'4741': ['DC012$'], '4742_count': 8}"
     },
     {
       "name": "samba appears in 0 Sysmon events",

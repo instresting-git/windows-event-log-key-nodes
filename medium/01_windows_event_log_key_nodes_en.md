@@ -110,7 +110,7 @@ This corpus has 33 records of 4662, 3 of which are routine replication backgroun
 
 - **4768** (TGT request; requires “Audit Kerberos Authentication Service”): `TargetUserName`, `ServiceName`, `TicketEncryptionType`, `IpAddress`, `Status`. **4771** (Kerberos pre-auth failure): `Status='0x18'`, `ServiceName='krbtgt/THREEBEESCO.COM'`, etc.
 - **4769** (TGS request): the key is `TicketEncryptionType`. **`0x12` is AES256-CTS-HMAC-SHA1-96; `0x17` is RC4-HMAC**. Both 4769 records in this corpus are normal machine-account tickets using `0x12`, not Kerberoasting. Do not guess from the presence of 4769 or a hex value.
-- **4776** (NTLM validation failure) and **4625** (logon failure): the former uses `TargetUserName` and `Workstation`; the latter uses `LogonType`, `IpAddress`, `Status`, and `AuthenticationPackageName`.
+- **4776** (NTLM credential validation, with the outcome in `Status`; all 12 records in this corpus are `0x0`, success) and **4625** (logon failure): the former uses `TargetUserName`, `Workstation`, and `Status`; the latter uses `LogonType`, `IpAddress`, `Status`, and `AuthenticationPackageName`.
 - **4624** `TargetLogonId` is the join key for subsequent events (see 3.7), except for anonymous logons as described in the traps section.
 
 **ETW-RPC nodes for ZeroLogon/PetitPotam:** Neither appears in the Security channel. They appear in `Microsoft-Windows-RPC` EID 5/6 traces that have no `System.Channel`, identified by `InterfaceUuid` + `ProcNum`:
@@ -130,9 +130,9 @@ Note that the **MS-NRPC GUID looks very similar to LSARPC/SAMR**: `{12345678-…
 
 **Security 4698/4699/4702** (scheduled-task creation/deletion/update) requires the “Audit Other Object Access Events” SACL. Observed `TaskName` values include `\CYAlyNSS` and `\FullPowersTask`; `TaskContent` is embedded XML, suitable for substring matching in a SIEM but not for direct equality comparison in XPath. **System 7045** (service installation) has key fields `ServiceName`, `ImagePath`, `ServiceType`, `StartType`, and `AccountName`; observed service names in this corpus include `spoolfool`, `remotesvc`, and `WinPwnage`. **System 7036** records service state changes (see the traps section).
 
-**WMI persistence:** Sysmon EID 19 (`EventNamespace`/`Name`/`Query`), 20 (`Operation`/`User`/`Name`/`Type`/`Destination`; in this corpus `Type` is `Command Line` or `Script`, and the command or script content is in `Destination`; there are no `CommandLine`/`Script` fields), and 21 (`Consumer`/`Filter`), combined with Security 4662 and 5136 on `root/subscription` paths.
+**WMI persistence:** Sysmon EID 19 (`EventNamespace`/`Name`/`Query`; all 4 `EventNamespace` records in this corpus are `root\CimV2`/`root\cimv2`, with sample names `AtomicRedTeam-WMIPersistence-Example` and `BotFilter82`), 20 (`Operation`/`User`/`Name`/`Type`/`Destination`; in this corpus `Type` is `Command Line` or `Script`, and the command or script content is in `Destination`; there are no `CommandLine`/`Script` fields), and 21 (`Consumer`/`Filter`). `root\subscription` appears only in Sysmon EID 1 command lines that create or manipulate subscriptions (WMIC `/namespace:...`) and in some Sysmon EID 21 `Filter`/`Consumer` paths; Security 4662 (33 records, `ObjectServer='DS'`, `ObjectName` in `%{GUID}` form) and 5136 (42 AD DS `ObjectDN` records) in this corpus are directory-service objects, with no WMI namespace audit events for `root/subscription`—do not use Security 4662/5136 as evidence of a WMI namespace.
 
-**Privilege and account manipulation:** This corpus actually contains 4720 (account created), 4724 (password reset), 4732 (added to a local group), 4738 (account changed), 4741/4742 (computer account changed), and 4781 (account renamed). Common events that do **not appear in this corpus (0 records)**—4726 (account deleted), 4728 (added to a global group), and 4756 (added to a universal group)—must not be listed as observed nodes here. In particular, **4732** (adding an account to local Administrators) is the typical “group member added” signal in this corpus.
+**Privilege and account manipulation:** This corpus actually contains 4720 (account created), 4724 (password reset), 4732 (added to a local group), 4738 (account changed), 4741 (computer account created), 4742 (computer account changed), and 4781 (account renamed). Common events that do **not appear in this corpus (0 records)**—4726 (account deleted), 4728 (added to a global group), and 4756 (added to a universal group)—must not be listed as observed nodes here. In particular, **4732** (adding an account to local Administrators) is the typical “group member added” signal in this corpus.
 
 ### 3.4 Lateral Movement, Remote Access, and File Transfer
 
@@ -199,8 +199,10 @@ The following two queries are conservative **starting points** that can be used 
 
 ```xml
 *[System[Provider[@Name='Microsoft-Windows-Sysmon'] and EventID=10]
-  and EventData[Data[@Name='TargetImage']='C:\Windows\System32\lsass.exe']]
+  and EventData[Data[@Name='TargetImage']='C:\Windows\system32\lsass.exe']]
 ```
+
+`TargetImage` path casing varies with the source process (in this corpus, 25 records use `C:\Windows\system32\lsass.exe` and 3 use `C:\windows\system32\lsass.exe`; none uses the capitalized `System32`). XPath `=` is a case-sensitive string comparison, so the lowercase form above is only a directly replayable starting point; production rules should enumerate case variants with `or` or normalize in the SIEM.
 
 ```xml
 *[System[Provider[@Name='Microsoft-Windows-Security-Auditing'] and EventID=4662]

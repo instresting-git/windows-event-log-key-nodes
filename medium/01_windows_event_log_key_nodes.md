@@ -110,7 +110,7 @@
 
 - **4768**（TGT 要求，需「稽核 Kerberos 驗證服務」）：`TargetUserName`、`ServiceName`、`TicketEncryptionType`、`IpAddress`、`Status`；**4771**（Kerberos pre-auth 失敗）：`Status='0x18'`、`ServiceName='krbtgt/THREEBEESCO.COM'` 等。
 - **4769**（TGS 要求）：關鍵在 `TicketEncryptionType`。**0x12 是 AES256-CTS-HMAC-SHA1-96，0x17 才是 RC4-HMAC**；本集 2 筆 4769 都是 `0x12` 的正常機器帳號 TGS，不是 Kerberoasting。不要看到 4769 或十六進位值就亂猜。
-- **4776**（NTLM 驗證失敗）與 **4625**（登入失敗）：前者看 `TargetUserName`、`Workstation`；後者看 `LogonType`、`IpAddress`、`Status`、`AuthenticationPackageName`。
+- **4776**（NTLM 憑證驗證，成敗看 `Status`；本集 12 筆全部為 `0x0` 成功）與 **4625**（登入失敗）：前者看 `TargetUserName`、`Workstation`、`Status`；後者看 `LogonType`、`IpAddress`、`Status`、`AuthenticationPackageName`。
 - **4624** 的 `TargetLogonId` 是後續事件的關聯鑰匙（見 3.7），但匿名登入例外見陷阱章節。
 
 **ZeroLogon／PetitPotam 的 ETW-RPC 節點：** 這兩者不出現在 Security 通道，而是在沒有 `System.Channel` 的 `Microsoft-Windows-RPC` EID 5／6 追蹤中，靠 `InterfaceUuid` + `ProcNum` 識別：
@@ -130,9 +130,9 @@
 
 **Security 4698／4699／4702**（排程工作建立／刪除／更新）需要 SACL「稽核其他物件存取事件」。實測 `TaskName` 有 `\CYAlyNSS`、`\FullPowersTask` 等；`TaskContent` 是內嵌 XML，適合在 SIEM 做子字串比對，不適合直接放進 XPath 等值比較。**System 7045**（服務安裝）的關鍵欄位是 `ServiceName`、`ImagePath`、`ServiceType`、`StartType`、`AccountName`——本集出現 `spoolfool`、`remotesvc`、`WinPwnage` 等；**System 7036** 則是服務狀態變更（見陷阱章節）。
 
-**WMI 持久化：** Sysmon EID 19（`EventNamespace`／`Name`／`Query`）、20（`Operation`／`User`／`Name`／`Type`／`Destination`；本語料 `Type` 為 `Command Line` 或 `Script`，命令／腳本內容在 `Destination`，沒有 `CommandLine`／`Script` 欄位）、21（`Consumer`／`Filter`），配合 Security 4662 與 5136 的 `root/subscription` 路徑。
+**WMI 持久化：** Sysmon EID 19（`EventNamespace`／`Name`／`Query`；本集 4 筆 `EventNamespace` 皆為 `root\CimV2`／`root\cimv2`，樣本名為 `AtomicRedTeam-WMIPersistence-Example` 與 `BotFilter82`）、20（`Operation`／`User`／`Name`／`Type`／`Destination`；本語料 `Type` 為 `Command Line` 或 `Script`，命令／腳本內容在 `Destination`，沒有 `CommandLine`／`Script` 欄位）、21（`Consumer`／`Filter`）。`root\subscription` 只出現在建立或操作訂閱的 Sysmon EID 1 命令列（WMIC `/namespace:...`）與部分 Sysmon EID 21 的 `Filter`／`Consumer` 路徑；本語料的 Security 4662（33 筆，`ObjectServer='DS'`、`ObjectName` 為 `%{GUID}`）與 5136（42 筆 AD DS `ObjectDN`）都是目錄服務物件，沒有 `root/subscription` 的 WMI 審計事件，不能拿 Security 4662/5136 當 WMI 命名空間的依據。
 
-**權限與帳號操縱：** 本語料實際觀察到 4720（建立帳號）、4724（重設密碼）、4732（加入本機群組）、4738（帳號變更）、4741（電腦帳號變更）、4742（電腦帳號變更）、4781（帳號重新命名）。常見但**本語料未出現（0 筆）**的 4726（刪除帳號）、4728（加入全域群組）與 4756（加入通用群組）不應列為本集已觀察節點。尤其 **4732**（將帳號加入本機 Administrators）是本集「新增群組成員」的典型訊號。
+**權限與帳號操縱：** 本語料實際觀察到 4720（建立帳號）、4724（重設密碼）、4732（加入本機群組）、4738（帳號變更）、4741（電腦帳號建立）、4742（電腦帳號變更）、4781（帳號重新命名）。常見但**本語料未出現（0 筆）**的 4726（刪除帳號）、4728（加入全域群組）與 4756（加入通用群組）不應列為本集已觀察節點。尤其 **4732**（將帳號加入本機 Administrators）是本集「新增群組成員」的典型訊號。
 
 ### 3.4 橫向移動、遠端存取與檔案傳輸
 
@@ -199,8 +199,10 @@
 
 ```xml
 *[System[Provider[@Name='Microsoft-Windows-Sysmon'] and EventID=10]
-  and EventData[Data[@Name='TargetImage']='C:\Windows\System32\lsass.exe']]
+  and EventData[Data[@Name='TargetImage']='C:\Windows\system32\lsass.exe']]
 ```
+
+`TargetImage` 的路徑大小寫隨來源行程而異（本集 25 筆為 `C:\Windows\system32\lsass.exe`、3 筆為 `C:\windows\system32\lsass.exe`，沒有任何一筆是大寫 `System32`）；XPath 的 `=` 是大小寫敏感比較，上面用小寫只是可直接重放的起點，完整規則要用 `or` 列出變體或在 SIEM 正規化。
 
 ```xml
 *[System[Provider[@Name='Microsoft-Windows-Security-Auditing'] and EventID=4662]

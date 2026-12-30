@@ -16,6 +16,7 @@ import collections
 import glob
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -167,6 +168,75 @@ def run_checks(parsed: Path):
           len(t147a) == 1 and "frida-winjector-helper-32.exe" in t147a[0]["data"].get("SourceImage", "") and
           t147a[0]["data"].get("TargetImage", "").lower().endswith("teamviewer.exe"),
           [(e["data"].get("SourceImage"), e["data"].get("TargetImage")) for e in t147a])
+
+    # Second review pass: XPath casing, WMI namespace, account/credential wording.
+    lsass = [e for e in events if e["provider"] == "Microsoft-Windows-Sysmon" and e["eid"] == 10
+             and str(e["data"].get("TargetImage", "")).lower().endswith("\\lsass.exe")]
+    lsass_variants = collections.Counter(e["data"].get("TargetImage") for e in lsass)
+    check("Sysmon 10 LSASS TargetImage: 28 records, all lowercase system32 (25 + 3), none with capitalized System32",
+          len(lsass) == 28 and lsass_variants == {
+              r"C:\Windows\system32\lsass.exe": 25,
+              r"C:\windows\system32\lsass.exe": 3,
+          } and all("System32" not in str(e["data"].get("TargetImage", "")) for e in lsass),
+          dict(lsass_variants))
+
+    def strip_quoted(value):
+        text = str(value).strip().strip('"').strip("'")
+        while "\\\\" in text:
+            text = text.replace("\\\\", "\\")
+        return text
+
+    sys19 = [e for e in events if e["provider"] == "Microsoft-Windows-Sysmon" and e["eid"] == 19]
+    namespaces = collections.Counter(strip_quoted(e["data"].get("EventNamespace")) for e in sys19)
+    names19 = {strip_quoted(e["data"].get("Name")) for e in sys19}
+    check("Sysmon 19 EventNamespace is root\\cimv2 (CimV2/cimv2) in all 4 records; names AtomicRedTeam-WMIPersistence-Example and BotFilter82",
+          len(sys19) == 4 and all(ns.lower() == r"root\cimv2" for ns in namespaces) and
+          names19 == {"AtomicRedTeam-WMIPersistence-Example", "BotFilter82"},
+          {"namespaces": dict(namespaces), "names": sorted(names19)})
+
+    sec4662 = [e for e in events if e["channel"] == SECURITY and e["eid"] == 4662]
+    check("Security 4662: 33 DS records with %{GUID} ObjectName and no WMI namespace path",
+          len(sec4662) == 33 and all(
+              e["data"].get("ObjectServer") == "DS" and
+              re.fullmatch(r"%\{[0-9a-fA-F-]+\}", str(e["data"].get("ObjectName", ""))) is not None and
+              "subscription" not in json.dumps(e["data"]).lower()
+              for e in sec4662
+          ),
+          collections.Counter(e["data"].get("ObjectServer") for e in sec4662))
+    sec5136 = [e for e in events if e["channel"] == SECURITY and e["eid"] == 5136]
+    check("Security 5136: 42 AD DS ObjectDN records, no WMI namespace path",
+          len(sec5136) == 42 and all(
+              "dc=" in str(e["data"].get("ObjectDN", "")).lower() and
+              "subscription" not in json.dumps(e["data"]).lower() and
+              "root\\" not in json.dumps(e["data"]).lower()
+              for e in sec5136
+          ),
+          collections.Counter(e["data"].get("ObjectClass") for e in sec5136))
+    subscription_events = [e for e in events if "subscription" in json.dumps(e["data"]).lower()
+                           and "root" in json.dumps(e["data"]).lower()]
+    sub_by_eid = collections.Counter(e["eid"] for e in subscription_events)
+    sub_fields_ok = all(
+        ([k for k, v in e["data"].items() if "subscription" in str(v).lower() and "root" in str(v).lower()] == ["CommandLine"])
+        if e["eid"] == 1 else
+        (set(k for k, v in e["data"].items() if "subscription" in str(v).lower() and "root" in str(v).lower()) <= {"Filter", "Consumer"})
+        for e in subscription_events
+    )
+    check("root\\subscription occurs only in Sysmon 1 CommandLine (6) and Sysmon 21 Filter/Consumer (3 events), never Security or Sysmon 19 EventNamespace",
+          len(subscription_events) == 9 and sub_by_eid == {1: 6, 21: 3} and sub_fields_ok and
+          all(e["provider"] == "Microsoft-Windows-Sysmon" and e["eid"] in (1, 21) for e in subscription_events),
+          {"by_eid": dict(sub_by_eid), "fields_ok": sub_fields_ok})
+
+    n4776 = [e for e in events if e["channel"] == SECURITY and e["eid"] == 4776]
+    check("4776: 12 NTLM credential validations, every Status is 0x0 (success), not failures",
+          len(n4776) == 12 and all(e["data"].get("Status") == "0x0" for e in n4776),
+          collections.Counter(e["data"].get("Status") for e in n4776))
+    a4741 = [e for e in events if e["channel"] == SECURITY and e["eid"] == 4741]
+    a4742 = [e for e in events if e["channel"] == SECURITY and e["eid"] == 4742]
+    check("4741 = 1 computer account created (DC012$), 4742 = 8 computer account changed",
+          len(a4741) == 1 and a4741[0]["data"].get("TargetUserName") == "DC012$" and
+          len(a4742) == 8 and all("ComputerAccountChange" in e["data"] for e in a4742),
+          {"4741": [e["data"].get("TargetUserName") for e in a4741],
+           "4742_count": len(a4742)})
 
     # RuleName labels / samba absence.
     sysmon = [e for e in events if e["provider"] == "Microsoft-Windows-Sysmon"]

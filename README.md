@@ -60,7 +60,7 @@ scripts/validate_article_claims.py ──▶ analysis/article1_claim_checks.json
 | `scripts/verify_xpath_hits.py` | 深入報告用：用 `lxml` 實跑 XPath 命中數（需 `lxml`） |
 | `analysis/channel_eid_stats.json` | 已提交的聚合統計（150 rows，來自 `parsed/`，不含原始事件） |
 | `analysis/article1_metrics.json` | 已提交的文章指標摘要（圖表與表格引用值） |
-| `analysis/article1_claim_checks.json` | 文章一宣稱驗證報告（27 項 checks，全部 PASS） |
+| `analysis/article1_claim_checks.json` | 文章一宣稱驗證報告（34 項 checks，全部 PASS） |
 | `analysis/eid_lookup_index.json`、`analysis/1102_positions.json`、`analysis/notes/` | XPath/1102 深入驗證所需的小型研究輸入資料 |
 
 ## 重現方式
@@ -87,7 +87,7 @@ python3 scripts/make_fig1.py
 # 5) 重驗文章一比對語料的主張（BITS、1102、WMI、PsExec、7036、時間範圍等）
 python3 scripts/validate_article_claims.py --parsed parsed \
   --out analysis/article1_claim_checks.json
-# 預期輸出：27/27 checks passed
+# 預期輸出：34/34 checks passed
 ```
 
 若你手上已經有乾淨解析好的 `parsed/`（`manifest.json` + `000.jsonl`…），可以跳過 2–3 步；`scripts/analyze_parsed.py --parsed /path/to/parsed` 與 `scripts/dump_all.py --repo ... --out ...` 都支援自訂路徑。
@@ -109,17 +109,18 @@ python3 scripts/verify_xpath_hits.py         # 需要 lxml + parsed/ + notes/
 
 ## 文章勘誤與驗證（2026-12-30）
 
-文章一（中／英文同步）已依 `parsed/` 全部 278 檔、37,364 筆事件重新核對並修正下列主張；`scripts/validate_article_claims.py` 以 27 項自動檢查固定住這些事實，報告見 `analysis/article1_claim_checks.json`：
+文章一（中／英文同步）已依 `parsed/` 全部 278 檔、37,364 筆事件重新核對並修正下列主張；`scripts/validate_article_claims.py` 以 34 項自動檢查固定住這些事實，報告見 `analysis/article1_claim_checks.json`：
 
 - **Security Level**：不是全部 Level 0；本集 1,553 筆 Security 為 Level 0，唯一例外是 24 筆 `1102`（Level 4）。
 - **BITS**：EID 3/4 沒有 `url`；3 是 job 屬性（255 筆 `jobId/jobOwner/jobTitle/processId/processPath`，2 筆 `string/string2/string3`），4 是流量統計；59/60 的 `url` 是 SetNotifyCmdLine 目標，EID 61 的 `NotifyCmdLine` 不存在。`persist_bitsadmin` 只有 BITS 事件（`backdoor`/`hola` → 本地 `cmd.exe`）；真正的 `/setnotifycmdline AtomicBITS ...` 在 `AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx` 的 Sysmon EID 1。
 - **不存在的事件**：4103、4726、4728、4756 在本語料皆 0 筆，不再列為已觀察事件。
 - **PsExec**：4 筆 `PSEXESVC.exe` Sysmon EID 1 的 `CommandLine` 都沒有 `-service`；只有 1 筆 ParentImage 為 `services.exe`。
-- **WMI EID 20**：欄位是 `Operation/User/Name/Type/Destination`，沒有 `CommandLine`/`Script`；`Type` 為 `Command Line`（4）或 `Script`（1）。
+- **WMI EID 20 與命名空間**：EID 20 欄位是 `Operation/User/Name/Type/Destination`，沒有 `CommandLine`/`Script`；`Type` 為 `Command Line`（4）或 `Script`（1）。Sysmon EID 19 的 4 筆 `EventNamespace` 全為 `root\CimV2`／`root\cimv2`（樣本 `AtomicRedTeam-WMIPersistence-Example`、`BotFilter82`）；`root\subscription` 只出現在 Sysmon EID 1 的 WMIC 命令列（6 筆）與 Sysmon EID 21 的 `Filter`/`Consumer`（3 筆事件），不在 Security。Security 4662（33 筆，`ObjectServer='DS'`、`ObjectName='%{GUID}'`）與 5136（42 筆 AD DS `ObjectDN`）都是目錄服務物件，不是 WMI 審計事件。
 - **`0x147a`**：本集只有 1 筆，是 Frida helper `frida-winjector-helper-32.exe` 存取 `TeamViewer.exe`，屬攻擊工具而不是正常工具；另外 `samba` 在 Sysmon 為 0 筆，已從 `RuleName` 誤標示例移除。
 - **1102**：24 筆都在檔首；Security 的 `System.Security@UserID` 全數為空；20 筆接續記錄 RID+1，其餘 4 筆跳號但下一筆仍為攻擊事件，不能只看 RID 連續性。
 - **7036 Binary**：原始 XML 的 Base64（`VwBlAHIAUwB2AGMALwA0AAAA`）解出 UTF-16LE `WerSvc/4`（running）；parsed JSONL 則已是 hex（`5700650072005300760063002F0034000000`）。
-- **XPath 與時間範圍**：`band()` 不在本語料的事件檢視器逐條回放；時間範圍為 2017-06-09（Security 4794）至 2023-01-24（Security 4799）。
+- **XPath 與時間範圍**：`band()` 不在本語料的事件檢視器逐條回放；lsass 範例的 `TargetImage` 改為小寫 `C:\Windows\system32\lsass.exe`（本集 25 筆；另 3 筆為小寫 `windows\system32`，沒有大寫 `System32`），並註明 XPath `=` 大小寫敏感；時間範圍為 2017-06-09（Security 4794）至 2023-01-24（Security 4799）。
+- **帳號與認證措辭**：4741 是電腦帳號建立（本集 1 筆 `DC012$`）、4742 才是變更（8 筆）；4776 是 NTLM 憑證驗證，本集 12 筆 `Status` 全為 `0x0`（成功），不是驗證失敗事件。
 
 ## 方法備註與限制
 
@@ -127,5 +128,5 @@ python3 scripts/verify_xpath_hits.py         # 需要 lxml + parsed/ + notes/
 - `analysis/channel_eid_stats.json` 的 `all_files` 來自實際掃到的每個檔案；同一 channel 的獨立檔案數是 `all_files` 的聯集，不是把各 EventID 的 `files` 數字相加。
 - 278 檔均成功解碼；圖 1 與文章的數字都是這個 pinned 語料的描述統計，**不是**企業環境的事件量基準或誤報率。
 - 文章原始研究亦包含手寫的事件節點筆記與 XPath 抽驗；此 repo 只帶再現所需的程式與小型輸入資料，完整長篇報告不是此文章 repo 的必要輸出。
-- `analysis/notes/` 是封存的原始研究筆記，可能保留研究過程中未採用的初步讀值；對外文章主張以已修正的中／英文文章與 `scripts/validate_article_claims.py` 的 27 項檢查為準。
+- `analysis/notes/` 是封存的原始研究筆記，可能保留研究過程中未採用的初步讀值；對外文章主張以已修正的中／英文文章與 `scripts/validate_article_claims.py` 的 34 項檢查為準。
 - 本 repo 自製程式碼與文章以 MIT 授權（見 `LICENSE`）；上游語料為其作者以 GPLv3 釋出，使用時請遵循上游授權。
